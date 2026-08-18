@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Primepower Structural Explorer</title>
+  <meta name="description" content="Explore recursive prime-exponent structures, counting shapes and carry spectra for the first million integers.">
+  <meta name="theme-color" content="#081015">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="controls.css">
+</head>
+<body>
+  <header>
+    <div><span class="eyebrow">BASE-PRIME WORKBENCH</span><h1>See counting change shape</h1></div>
+    <div id="status" class="status">Loading the million-number census…</div>
+  </header>
+
+  <main>
+    <section class="hero-grid">
+      <article class="panel number-panel">
+        <div class="panel-title"><div><span class="kicker">NUMBER DOSSIER</span><h2>Inspect one number</h2></div>
+          <form id="number-form"><input id="number-input" type="number" min="1" max="1000000" value="72"><button>Inspect</button></form>
+        </div>
+        <div class="quick-nav"><button type="button" data-step="-10">−10</button><button type="button" data-step="-1">← previous</button><button type="button" data-step="1">next →</button><button type="button" data-step="10">+10</button><span class="muted">Keyboard: ← →</span></div>
+        <div id="number-summary" class="number-summary"></div>
+        <div class="notation"><label>Flat</label><code id="flat"></code></div>
+        <div class="notation"><label>Recursive</label><code id="recursive"></code></div>
+        <h3>Recursive exponent tree</h3><div id="tree" class="tree"></div>
+      </article>
+
+      <article class="panel carry-panel">
+        <span class="kicker">COUNTING EVENT</span><h2 id="carry-title">71 → 72</h2>
+        <p class="muted">Each bar is how far the carry travels in that prime-number base.</p>
+        <div id="carry-chart" class="carry-chart"></div>
+        <div id="carry-explanation" class="callout"></div>
+      </article>
+    </section>
+
+    <section class="panel timeline-panel">
+      <div class="panel-title"><div><span class="kicker">THE COUNTING TRAJECTORY</span><h2>Shape changes while counting</h2></div>
+        <form id="range-form"><label>Start <input id="range-start" type="number" min="1" max="999900" value="1"></label>
+          <label>Count <input id="range-count" type="number" min="20" max="1000" value="300"></label>
+          <label>Colour <select id="timeline-colour"><option value="height">height</option><option value="shape">shape</option><option value="support">prime support</option><option value="nodes">nodes</option></select></label>
+          <label>Bars <select id="timeline-bars"><option value="nodes">nodes</option><option value="support">prime support</option><option value="height">height</option></select></label><button>Draw</button></form>
+      </div>
+      <div class="transport"><button type="button" id="page-back">◀ page</button><button type="button" id="zoom-in">zoom in</button><button type="button" id="zoom-out">zoom out</button><button type="button" id="page-forward">page ▶</button><button type="button" id="centre-number">centre inspected number</button></div>
+      <div class="legend"><span><i class="height h1"></i>height 1</span><span><i class="height h2"></i>height 2</span><span><i class="height h3"></i>height 3</span><span><i class="height h4"></i>height 4</span></div>
+      <canvas id="timeline" height="280"></canvas><div id="timeline-tip" class="tip">Click a column to inspect it.</div>
+    </section>
+
+    <section class="two-grid">
+      <article class="panel"><span class="kicker">THE FIRST MILLION</span><div class="inline-title"><h2>Structural distribution</h2><select id="metric-select"><option value="height">height</option><option value="prime_support">prime support</option><option value="nodes">nodes</option><option value="leaves">leaves</option><option value="dag_nodes">DAG nodes</option><option value="repeated_subtrees">repeated subtrees</option></select></div>
+        <div id="height-bars" class="bars"></div><p id="metric-note" class="muted">Most structures are shallow. Height and textual width are separate.</p></article>
+      <article class="panel"><span class="kicker">CARRY DEPTH</span><h2>Longest carry per step</h2>
+        <div id="depth-bars" class="bars"></div><p class="muted">Log-scaled counts. The rarest event is a 19-place binary carry.</p></article>
+    </section>
+
+    <section class="panel graph-panel">
+      <div class="panel-title"><div><span class="kicker">SHAPE TRANSITION NETWORK</span><h2>The most frequent ways shape changes</h2></div>
+        <form><label>Edges <select id="edge-count"><option>25</option><option selected>50</option><option>100</option><option>200</option></select></label><label>Labels <select id="node-label"><option value="id">shape ID</option><option value="expression">expression</option></select></label><button type="button" id="redraw-network">Redraw</button></form></div>
+      <canvas id="network" height="620"></canvas>
+      <div id="network-tip" class="tip">Shapes ignore prime identities. Hover over a node or edge.</div>
+    </section>
+
+    <section class="panel compare-panel">
+      <div class="panel-title"><div><span class="kicker">TWO NUMBER DOSSIERS</span><h2>Compare, add and multiply</h2></div>
+        <form id="compare-form"><input id="compare-a" type="number" min="1" max="1000000" value="5"><span>and</span>
+          <input id="compare-b" type="number" min="1" max="1000000" value="6"><button>Compare</button></form></div>
+      <div id="comparison" class="comparison"></div>
+    </section>
+  </main>
+  <script src="static.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

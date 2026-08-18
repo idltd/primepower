@@ -1,0 +1,27 @@
+select {
+  border: 1px solid #34505a;
+  background: #0a151a;
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 9px 11px;
+  font: inherit;
+}
+
+.quick-nav, .transport {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 8px 0 16px;
+}
+
+.quick-nav button, .transport button {
+  background: #19313a;
+  color: var(--ink);
+  border: 1px solid #34505a;
+  padding: 6px 10px;
+}
+
+.transport { margin-top: 2px; }
+.inline-title { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+.selected-column { color: var(--lime); }

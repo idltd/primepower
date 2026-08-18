@@ -1,0 +1,909 @@
+{
+  "range": [
+    1,
+    1000000
+  ],
+  "steps": 999999,
+  "exact_interpretation": {
+    "per_base": "carry length in base p for n->n+1 equals v_p(n+1)",
+    "spectrum": "prime factorization exponent vector of n+1",
+    "carry_count": "omega(n+1), number of distinct prime factors",
+    "carry_load": "Omega(n+1), number of prime factors with multiplicity",
+    "recursive_height": "recursive structure of the carry-length values"
+  },
+  "distributions": {
+    "simultaneous_carry_count": {
+      "1": 78734,
+      "2": 288726,
+      "3": 379720,
+      "4": 208034,
+      "5": 42492,
+      "6": 2285,
+      "7": 8
+    },
+    "total_carry_load": {
+      "1": 78498,
+      "2": 210035,
+      "3": 250853,
+      "4": 198062,
+      "5": 124465,
+      "6": 68963,
+      "7": 35585,
+      "8": 17572,
+      "9": 8491,
+      "10": 4016,
+      "11": 1878,
+      "12": 865,
+      "13": 400,
+      "14": 179,
+      "15": 79,
+      "16": 35,
+      "17": 14,
+      "18": 7,
+      "19": 2
+    },
+    "maximum_carry_length": {
+      "1": 607925,
+      "2": 223984,
+      "3": 92029,
+      "4": 40449,
+      "5": 18566,
+      "6": 8767,
+      "7": 4219,
+      "8": 2057,
+      "9": 1011,
+      "10": 499,
+      "11": 248,
+      "12": 123,
+      "13": 61,
+      "14": 31,
+      "15": 15,
+      "16": 8,
+      "17": 4,
+      "18": 2,
+      "19": 1
+    },
+    "recursive_carry_height": {
+      "1": 607925,
+      "2": 347997,
+      "3": 44069,
+      "4": 8
+    },
+    "individual_carry_lengths": {
+      "1": 2401660,
+      "2": 277306,
+      "3": 97755,
+      "4": 41235,
+      "5": 18684,
+      "6": 8786,
+      "7": 4222,
+      "8": 2057,
+      "9": 1011,
+      "10": 499,
+      "11": 248,
+      "12": 123,
+      "13": 61,
+      "14": 31,
+      "15": 15,
+      "16": 8,
+      "17": 4,
+      "18": 2,
+      "19": 1
+    },
+    "recursive_exponent_shape_ids": {
+      "0": 2401660,
+      "1": 398281,
+      "2": 44303,
+      "3": 9331,
+      "4": 125,
+      "5": 8
+    }
+  },
+  "deepest_events": [
+    {
+      "target": 524288,
+      "source": 524287,
+      "maximum_length": 19,
+      "carry_load": 19,
+      "carry_count": 1
+    },
+    {
+      "target": 786432,
+      "source": 786431,
+      "maximum_length": 18,
+      "carry_load": 19,
+      "carry_count": 2
+    },
+    {
+      "target": 262144,
+      "source": 262143,
+      "maximum_length": 18,
+      "carry_load": 18,
+      "carry_count": 1
+    },
+    {
+      "target": 917504,
+      "source": 917503,
+      "maximum_length": 17,
+      "carry_load": 18,
+      "carry_count": 2
+    },
+    {
+      "target": 655360,
+      "source": 655359,
+      "maximum_length": 17,
+      "carry_load": 18,
+      "carry_count": 2
+    },
+    {
+      "target": 393216,
+      "source": 393215,
+      "maximum_length": 17,
+      "carry_load": 18,
+      "carry_count": 2
+    },
+    {
+      "target": 131072,
+      "source": 131071,
+      "maximum_length": 17,
+      "carry_load": 17,
+      "carry_count": 1
+    },
+    {
+      "target": 983040,
+      "source": 983039,
+      "maximum_length": 16,
+      "carry_load": 18,
+      "carry_count": 3
+    },
+    {
+      "target": 589824,
+      "source": 589823,
+      "maximum_length": 16,
+      "carry_load": 18,
+      "carry_count": 2
+    },
+    {
+      "target": 851968,
+      "source": 851967,
+      "maximum_length": 16,
+      "carry_load": 17,
+      "carry_count": 2
+    },
+    {
+      "target": 720896,
+      "source": 720895,
+      "maximum_length": 16,
+      "carry_load": 17,
+      "carry_count": 2
+    },
+    {
+      "target": 458752,
+      "source": 458751,
+      "maximum_length": 16,
+      "carry_load": 17,
+      "carry_count": 2
+    },
+    {
+      "target": 327680,
+      "source": 327679,
+      "maximum_length": 16,
+      "carry_load": 17,
+      "carry_count": 2
+    },
+    {
+      "target": 196608,
+      "source": 196607,
+      "maximum_length": 16,
+      "carry_load": 17,
+      "carry_count": 2
+    },
+    {
+      "target": 65536,
+      "source": 65535,
+      "maximum_length": 16,
+      "carry_load": 16,
+      "carry_count": 1
+    },
+    {
+      "target": 884736,
+      "source": 884735,
+      "maximum_length": 15,
+      "carry_load": 18,
+      "carry_count": 2
+    },
+    {
+      "target": 688128,
+      "source": 688127,
+      "maximum_length": 15,
+      "carry_load": 17,
+      "carry_count": 3
+    },
+    {
+      "target": 491520,
+      "source": 491519,
+      "maximum_length": 15,
+      "carry_load": 17,
+      "carry_count": 3
+    },
+    {
+      "target": 819200,
+      "source": 819199,
+      "maximum_length": 15,
+      "carry_load": 17,
+      "carry_count": 2
+    },
+    {
+      "target": 294912,
+      "source": 294911,
+      "maximum_length": 15,
+      "carry_load": 17,
+      "carry_count": 2
+    },
+    {
+      "target": 950272,
+      "source": 950271,
+      "maximum_length": 15,
+      "carry_load": 16,
+      "carry_count": 2
+    },
+    {
+      "target": 753664,
+      "source": 753663,
+      "maximum_length": 15,
+      "carry_load": 16,
+      "carry_count": 2
+    },
+    {
+      "target": 622592,
+      "source": 622591,
+      "maximum_length": 15,
+      "carry_load": 16,
+      "carry_count": 2
+    },
+    {
+      "target": 557056,
+      "source": 557055,
+      "maximum_length": 15,
+      "carry_load": 16,
+      "carry_count": 2
+    },
+    {
+      "target": 425984,
+      "source": 425983,
+      "maximum_length": 15,
+      "carry_load": 16,
+      "carry_count": 2
+    },
+    {
+      "target": 360448,
+      "source": 360447,
+      "maximum_length": 15,
+      "carry_load": 16,
+      "carry_count": 2
+    },
+    {
+      "target": 229376,
+      "source": 229375,
+      "maximum_length": 15,
+      "carry_load": 16,
+      "carry_count": 2
+    },
+    {
+      "target": 163840,
+      "source": 163839,
+      "maximum_length": 15,
+      "carry_load": 16,
+      "carry_count": 2
+    },
+    {
+      "target": 98304,
+      "source": 98303,
+      "maximum_length": 15,
+      "carry_load": 16,
+      "carry_count": 2
+    },
+    {
+      "target": 32768,
+      "source": 32767,
+      "maximum_length": 15,
+      "carry_load": 15,
+      "carry_count": 1
+    },
+    {
+      "target": 737280,
+      "source": 737279,
+      "maximum_length": 14,
+      "carry_load": 17,
+      "carry_count": 3
+    },
+    {
+      "target": 442368,
+      "source": 442367,
+      "maximum_length": 14,
+      "carry_load": 17,
+      "carry_count": 2
+    },
+    {
+      "target": 933888,
+      "source": 933887,
+      "maximum_length": 14,
+      "carry_load": 16,
+      "carry_count": 3
+    },
+    {
+      "target": 901120,
+      "source": 901119,
+      "maximum_length": 14,
+      "carry_load": 16,
+      "carry_count": 3
+    },
+    {
+      "target": 835584,
+      "source": 835583,
+      "maximum_length": 14,
+      "carry_load": 16,
+      "carry_count": 3
+    },
+    {
+      "target": 638976,
+      "source": 638975,
+      "maximum_length": 14,
+      "carry_load": 16,
+      "carry_count": 3
+    },
+    {
+      "target": 573440,
+      "source": 573439,
+      "maximum_length": 14,
+      "carry_load": 16,
+      "carry_count": 3
+    },
+    {
+      "target": 540672,
+      "source": 540671,
+      "maximum_length": 14,
+      "carry_load": 16,
+      "carry_count": 3
+    },
+    {
+      "target": 344064,
+      "source": 344063,
+      "maximum_length": 14,
+      "carry_load": 16,
+      "carry_count": 3
+    },
+    {
+      "target": 245760,
+      "source": 245759,
+      "maximum_length": 14,
+      "carry_load": 16,
+      "carry_count": 3
+    }
+  ],
+  "widest_events": [
+    {
+      "target": 930930,
+      "source": 930929,
+      "carry_count": 7,
+      "carry_load": 7,
+      "maximum_length": 1
+    },
+    {
+      "target": 903210,
+      "source": 903209,
+      "carry_count": 7,
+      "carry_load": 7,
+      "maximum_length": 1
+    },
+    {
+      "target": 881790,
+      "source": 881789,
+      "carry_count": 7,
+      "carry_load": 7,
+      "maximum_length": 1
+    },
+    {
+      "target": 870870,
+      "source": 870869,
+      "carry_count": 7,
+      "carry_load": 7,
+      "maximum_length": 1
+    },
+    {
+      "target": 746130,
+      "source": 746129,
+      "carry_count": 7,
+      "carry_load": 7,
+      "maximum_length": 1
+    },
+    {
+      "target": 690690,
+      "source": 690689,
+      "carry_count": 7,
+      "carry_load": 7,
+      "maximum_length": 1
+    },
+    {
+      "target": 570570,
+      "source": 570569,
+      "carry_count": 7,
+      "carry_load": 7,
+      "maximum_length": 1
+    },
+    {
+      "target": 510510,
+      "source": 510509,
+      "carry_count": 7,
+      "carry_load": 7,
+      "maximum_length": 1
+    },
+    {
+      "target": 960960,
+      "source": 960959,
+      "carry_count": 6,
+      "carry_load": 11,
+      "maximum_length": 6
+    },
+    {
+      "target": 850080,
+      "source": 850079,
+      "carry_count": 6,
+      "carry_load": 10,
+      "maximum_length": 5
+    },
+    {
+      "target": 829920,
+      "source": 829919,
+      "carry_count": 6,
+      "carry_load": 10,
+      "maximum_length": 5
+    },
+    {
+      "target": 742560,
+      "source": 742559,
+      "carry_count": 6,
+      "carry_load": 10,
+      "maximum_length": 5
+    },
+    {
+      "target": 702240,
+      "source": 702239,
+      "carry_count": 6,
+      "carry_load": 10,
+      "maximum_length": 5
+    },
+    {
+      "target": 628320,
+      "source": 628319,
+      "carry_count": 6,
+      "carry_load": 10,
+      "maximum_length": 5
+    },
+    {
+      "target": 480480,
+      "source": 480479,
+      "carry_count": 6,
+      "carry_load": 10,
+      "maximum_length": 5
+    },
+    {
+      "target": 942480,
+      "source": 942479,
+      "carry_count": 6,
+      "carry_load": 10,
+      "maximum_length": 4
+    },
+    {
+      "target": 720720,
+      "source": 720719,
+      "carry_count": 6,
+      "carry_load": 10,
+      "maximum_length": 4
+    },
+    {
+      "target": 995280,
+      "source": 995279,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 989520,
+      "source": 989519,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 979440,
+      "source": 979439,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 939120,
+      "source": 939119,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 925680,
+      "source": 925679,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 912912,
+      "source": 912911,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 895440,
+      "source": 895439,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 885360,
+      "source": 885359,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 868560,
+      "source": 868559,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 852720,
+      "source": 852719,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 828240,
+      "source": 828239,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 816816,
+      "source": 816815,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 810810,
+      "source": 810809,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 808080,
+      "source": 808079,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 794640,
+      "source": 794639,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 789360,
+      "source": 789359,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 757680,
+      "source": 757679,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 734160,
+      "source": 734159,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 683760,
+      "source": 683759,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 677040,
+      "source": 677039,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 656880,
+      "source": 656879,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 652080,
+      "source": 652079,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    },
+    {
+      "target": 633360,
+      "source": 633359,
+      "carry_count": 6,
+      "carry_load": 9,
+      "maximum_length": 4
+    }
+  ],
+  "most_active_prime_bases": [
+    {
+      "base": 2,
+      "events": 500000,
+      "total_carry_length": 999993,
+      "mean_length_when_active": 1.999986
+    },
+    {
+      "base": 3,
+      "events": 333333,
+      "total_carry_length": 499993,
+      "mean_length_when_active": 1.4999804999805
+    },
+    {
+      "base": 5,
+      "events": 200000,
+      "total_carry_length": 249998,
+      "mean_length_when_active": 1.24999
+    },
+    {
+      "base": 7,
+      "events": 142857,
+      "total_carry_length": 166664,
+      "mean_length_when_active": 1.1666491666491667
+    },
+    {
+      "base": 11,
+      "events": 90909,
+      "total_carry_length": 99998,
+      "mean_length_when_active": 1.0999790999791
+    },
+    {
+      "base": 13,
+      "events": 76923,
+      "total_carry_length": 83332,
+      "mean_length_when_active": 1.0833170833170833
+    },
+    {
+      "base": 17,
+      "events": 58823,
+      "total_carry_length": 62497,
+      "mean_length_when_active": 1.0624585621270592
+    },
+    {
+      "base": 19,
+      "events": 52631,
+      "total_carry_length": 55553,
+      "mean_length_when_active": 1.0555186107047176
+    },
+    {
+      "base": 23,
+      "events": 43478,
+      "total_carry_length": 45453,
+      "mean_length_when_active": 1.0454252725516353
+    },
+    {
+      "base": 29,
+      "events": 34482,
+      "total_carry_length": 35713,
+      "mean_length_when_active": 1.0356997853952787
+    },
+    {
+      "base": 31,
+      "events": 32258,
+      "total_carry_length": 33332,
+      "mean_length_when_active": 1.0332940665881332
+    },
+    {
+      "base": 37,
+      "events": 27027,
+      "total_carry_length": 27776,
+      "mean_length_when_active": 1.0277130277130277
+    },
+    {
+      "base": 41,
+      "events": 24390,
+      "total_carry_length": 24998,
+      "mean_length_when_active": 1.024928249282493
+    },
+    {
+      "base": 43,
+      "events": 23255,
+      "total_carry_length": 23807,
+      "mean_length_when_active": 1.0237368307890775
+    },
+    {
+      "base": 47,
+      "events": 21276,
+      "total_carry_length": 21737,
+      "mean_length_when_active": 1.0216676066929875
+    },
+    {
+      "base": 53,
+      "events": 18867,
+      "total_carry_length": 19228,
+      "mean_length_when_active": 1.0191339375629407
+    },
+    {
+      "base": 59,
+      "events": 16949,
+      "total_carry_length": 17240,
+      "mean_length_when_active": 1.0171691545223907
+    },
+    {
+      "base": 61,
+      "events": 16393,
+      "total_carry_length": 16665,
+      "mean_length_when_active": 1.016592447996096
+    },
+    {
+      "base": 67,
+      "events": 14925,
+      "total_carry_length": 15150,
+      "mean_length_when_active": 1.015075376884422
+    },
+    {
+      "base": 71,
+      "events": 14084,
+      "total_carry_length": 14284,
+      "mean_length_when_active": 1.0142005112184038
+    },
+    {
+      "base": 73,
+      "events": 13698,
+      "total_carry_length": 13887,
+      "mean_length_when_active": 1.0137976346911959
+    },
+    {
+      "base": 79,
+      "events": 12658,
+      "total_carry_length": 12820,
+      "mean_length_when_active": 1.0127982303681466
+    },
+    {
+      "base": 83,
+      "events": 12048,
+      "total_carry_length": 12194,
+      "mean_length_when_active": 1.0121181938911024
+    },
+    {
+      "base": 89,
+      "events": 11235,
+      "total_carry_length": 11362,
+      "mean_length_when_active": 1.0113039608366712
+    },
+    {
+      "base": 97,
+      "events": 10309,
+      "total_carry_length": 10416,
+      "mean_length_when_active": 1.0103792802405664
+    },
+    {
+      "base": 101,
+      "events": 9900,
+      "total_carry_length": 9998,
+      "mean_length_when_active": 1.0098989898989899
+    },
+    {
+      "base": 103,
+      "events": 9708,
+      "total_carry_length": 9802,
+      "mean_length_when_active": 1.0096827358879275
+    },
+    {
+      "base": 107,
+      "events": 9345,
+      "total_carry_length": 9432,
+      "mean_length_when_active": 1.0093097913322633
+    },
+    {
+      "base": 109,
+      "events": 9174,
+      "total_carry_length": 9258,
+      "mean_length_when_active": 1.0091563113145847
+    },
+    {
+      "base": 113,
+      "events": 8849,
+      "total_carry_length": 8927,
+      "mean_length_when_active": 1.008814555316985
+    },
+    {
+      "base": 127,
+      "events": 7874,
+      "total_carry_length": 7936,
+      "mean_length_when_active": 1.0078740157480315
+    },
+    {
+      "base": 131,
+      "events": 7633,
+      "total_carry_length": 7691,
+      "mean_length_when_active": 1.007598585091052
+    },
+    {
+      "base": 137,
+      "events": 7299,
+      "total_carry_length": 7352,
+      "mean_length_when_active": 1.0072612686669407
+    },
+    {
+      "base": 139,
+      "events": 7194,
+      "total_carry_length": 7245,
+      "mean_length_when_active": 1.0070892410341952
+    },
+    {
+      "base": 149,
+      "events": 6711,
+      "total_carry_length": 6756,
+      "mean_length_when_active": 1.0067054090299508
+    },
+    {
+      "base": 151,
+      "events": 6622,
+      "total_carry_length": 6665,
+      "mean_length_when_active": 1.0064935064935066
+    },
+    {
+      "base": 157,
+      "events": 6369,
+      "total_carry_length": 6409,
+      "mean_length_when_active": 1.0062804207881928
+    },
+    {
+      "base": 163,
+      "events": 6134,
+      "total_carry_length": 6171,
+      "mean_length_when_active": 1.0060319530485817
+    },
+    {
+      "base": 167,
+      "events": 5988,
+      "total_carry_length": 6023,
+      "mean_length_when_active": 1.0058450233800935
+    },
+    {
+      "base": 173,
+      "events": 5780,
+      "total_carry_length": 5813,
+      "mean_length_when_active": 1.0057093425605537
+    }
+  ],
+  "runtime_seconds": 62.54149899998447
+}

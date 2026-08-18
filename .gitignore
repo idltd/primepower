@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.edge-shot-profile*/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Short-lived local smoke outputs; the three canonical million-range datasets
+# are intentionally versioned for reproducibility.
+results/smoke/
+results/counting-smoke/
+results/carries-smoke/

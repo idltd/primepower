@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "primepower"
+version = "0.1.0"
+description = "An exploratory workbench for recursive base-prime notation"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "idltd"}]
+keywords = ["computational-mathematics", "prime-factorization", "visualization", "number-theory"]
+
+[project.urls]
+Homepage = "https://idltd.github.io/primepower/"
+Repository = "https://github.com/idltd/primepower"
+Issues = "https://github.com/idltd/primepower/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

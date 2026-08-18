@@ -1,0 +1,5968 @@
+{
+  "range": [
+    1,
+    1000000
+  ],
+  "definitions": {
+    "height": "factorization layers: 1 has height 0, primes 1, 4 has 2, 16 has 3",
+    "prime_columns": "index of largest occupied prime column",
+    "prime_support": "number of nonzero outer prime columns",
+    "nodes": "factorization and terminal-One nodes in the uncompressed tree",
+    "dag_nodes": "distinct exact subtree types after sharing repetitions",
+    "exponent_complexity": "all nodes below the outer root (invented exploratory measure)",
+    "branching_signature": "(height, outer support, leaves, nodes), deliberately coarse"
+  },
+  "runtime": {
+    "python": "3.12.6",
+    "build_seconds": 43.598924099991564,
+    "memory_note": "allocation tracing disabled because it dominated runtime; core metrics use compact typed arrays",
+    "total_seconds": 379.5225281000021,
+    "dataset_bytes": 9812267
+  },
+  "distributions": {
+    "prime_support": {
+      "0": 1,
+      "1": 78734,
+      "2": 288726,
+      "3": 379720,
+      "4": 208034,
+      "5": 42492,
+      "6": 2285,
+      "7": 8
+    },
+    "height": {
+      "0": 1,
+      "1": 607925,
+      "2": 347997,
+      "3": 44069,
+      "4": 8
+    },
+    "nodes": {
+      "1": 1,
+      "2": 78498,
+      "3": 210075,
+      "4": 273531,
+      "5": 234038,
+      "6": 135686,
+      "7": 53225,
+      "8": 13154,
+      "9": 1723,
+      "10": 69
+    },
+    "leaves": {
+      "1": 78724,
+      "2": 286319,
+      "3": 377474,
+      "4": 210535,
+      "5": 44456,
+      "6": 2483,
+      "7": 9
+    },
+    "distinct_subtrees": {
+      "1": 1,
+      "2": 607925,
+      "3": 326228,
+      "4": 63076,
+      "5": 2743,
+      "6": 27
+    },
+    "repeated_subtrees": {
+      "0": 78724,
+      "1": 285854,
+      "2": 364557,
+      "3": 207425,
+      "4": 55937,
+      "5": 7075,
+      "6": 422,
+      "7": 6
+    },
+    "dag_nodes": {
+      "1": 1,
+      "2": 607925,
+      "3": 326228,
+      "4": 63076,
+      "5": 2743,
+      "6": 27
+    },
+    "exponent_complexity": {
+      "0": 1,
+      "1": 78498,
+      "2": 210075,
+      "3": 273531,
+      "4": 234038,
+      "5": 135686,
+      "6": 53225,
+      "7": 13154,
+      "8": 1723,
+      "9": 69
+    }
+  },
+  "global_exact_subtree_frequency_top_30": [
+    {
+      "subtree_value": 1,
+      "occurrences": 2863165
+    },
+    {
+      "subtree_value": 2,
+      "occurrences": 319686
+    },
+    {
+      "subtree_value": 3,
+      "occurrences": 99813
+    },
+    {
+      "subtree_value": 4,
+      "occurrences": 41244
+    },
+    {
+      "subtree_value": 5,
+      "occurrences": 18685
+    },
+    {
+      "subtree_value": 6,
+      "occurrences": 8787
+    },
+    {
+      "subtree_value": 7,
+      "occurrences": 4223
+    },
+    {
+      "subtree_value": 8,
+      "occurrences": 2058
+    },
+    {
+      "subtree_value": 9,
+      "occurrences": 1012
+    },
+    {
+      "subtree_value": 10,
+      "occurrences": 500
+    },
+    {
+      "subtree_value": 11,
+      "occurrences": 249
+    },
+    {
+      "subtree_value": 12,
+      "occurrences": 124
+    },
+    {
+      "subtree_value": 13,
+      "occurrences": 62
+    },
+    {
+      "subtree_value": 14,
+      "occurrences": 32
+    },
+    {
+      "subtree_value": 15,
+      "occurrences": 16
+    },
+    {
+      "subtree_value": 16,
+      "occurrences": 9
+    },
+    {
+      "subtree_value": 17,
+      "occurrences": 5
+    },
+    {
+      "subtree_value": 18,
+      "occurrences": 3
+    },
+    {
+      "subtree_value": 19,
+      "occurrences": 2
+    }
+  ],
+  "maxima": {
+    "prime_columns": {
+      "value": 78498,
+      "examples": [
+        999983
+      ]
+    },
+    "prime_support": {
+      "value": 7,
+      "examples": [
+        510510,
+        570570,
+        690690,
+        746130,
+        870870,
+        881790,
+        903210,
+        930930
+      ]
+    },
+    "height": {
+      "value": 4,
+      "examples": [
+        65536,
+        196608,
+        327680,
+        458752,
+        589824,
+        720896,
+        851968,
+        983040
+      ]
+    },
+    "nodes": {
+      "value": 10,
+      "examples": [
+        176400,
+        226800,
+        277200,
+        317520,
+        327600,
+        356400,
+        388080,
+        396900,
+        421200,
+        428400,
+        435600,
+        458640,
+        478800,
+        485100,
+        498960,
+        514800,
+        529200,
+        550800,
+        573300,
+        579600
+      ]
+    },
+    "leaves": {
+      "value": 7,
+      "examples": [
+        510510,
+        570570,
+        690690,
+        746130,
+        870870,
+        881790,
+        903210,
+        930930,
+        960960
+      ]
+    },
+    "distinct_subtrees": {
+      "value": 6,
+      "examples": [
+        20736,
+        103680,
+        104976,
+        145152,
+        160000,
+        228096,
+        269568,
+        324000,
+        352512,
+        393984,
+        476928,
+        480000,
+        486000,
+        518400,
+        524880,
+        540000,
+        601344,
+        614656,
+        642816,
+        648000
+      ]
+    },
+    "repeated_subtrees": {
+      "value": 7,
+      "examples": [
+        485100,
+        573300,
+        749700,
+        762300,
+        837900,
+        900900
+      ]
+    },
+    "dag_nodes": {
+      "value": 6,
+      "examples": [
+        20736,
+        103680,
+        104976,
+        145152,
+        160000,
+        228096,
+        269568,
+        324000,
+        352512,
+        393984,
+        476928,
+        480000,
+        486000,
+        518400,
+        524880,
+        540000,
+        601344,
+        614656,
+        642816,
+        648000
+      ]
+    },
+    "recursive_text_length": {
+      "value": 78499,
+      "examples": [
+        999983
+      ]
+    },
+    "flat_text_length": {
+      "value": 78499,
+      "examples": [
+        999983
+      ]
+    },
+    "exponent_complexity": {
+      "value": 9,
+      "examples": [
+        176400,
+        226800,
+        277200,
+        317520,
+        327600,
+        356400,
+        388080,
+        396900,
+        421200,
+        428400,
+        435600,
+        458640,
+        478800,
+        485100,
+        498960,
+        514800,
+        529200,
+        550800,
+        573300,
+        579600
+      ]
+    }
+  },
+  "equivalence_classes": {
+    "tree_shape_ignoring_prime_identities": [
+      {
+        "key": "((), ())",
+        "count": 209867,
+        "min": 6,
+        "max": 999997,
+        "examples": [
+          6,
+          10,
+          14,
+          15
+        ]
+      },
+      {
+        "key": "((), (), ())",
+        "count": 206964,
+        "min": 30,
+        "max": 999994,
+        "examples": [
+          30,
+          42,
+          66,
+          70
+        ]
+      },
+      {
+        "key": "(((),), (), ())",
+        "count": 129150,
+        "min": 60,
+        "max": 999998,
+        "examples": [
+          60,
+          84,
+          90,
+          120
+        ]
+      },
+      {
+        "key": "((), (), (), ())",
+        "count": 92966,
+        "min": 210,
+        "max": 999957,
+        "examples": [
+          210,
+          330,
+          390,
+          462
+        ]
+      },
+      {
+        "key": "(((),), (), (), ())",
+        "count": 79485,
+        "min": 420,
+        "max": 999996,
+        "examples": [
+          420,
+          630,
+          660,
+          780
+        ]
+      },
+      {
+        "key": "((),)",
+        "count": 78498,
+        "min": 2,
+        "max": 999983,
+        "examples": [
+          2,
+          3,
+          5,
+          7
+        ]
+      },
+      {
+        "key": "(((),), ())",
+        "count": 66543,
+        "min": 12,
+        "max": 999981,
+        "examples": [
+          12,
+          18,
+          20,
+          24
+        ]
+      },
+      {
+        "key": "(((),), ((),), (), ())",
+        "count": 19479,
+        "min": 1260,
+        "max": 999972,
+        "examples": [
+          1260,
+          1980,
+          2100,
+          2340
+        ]
+      },
+      {
+        "key": "((), (), (), (), ())",
+        "count": 18387,
+        "min": 2310,
+        "max": 999978,
+        "examples": [
+          2310,
+          2730,
+          3570,
+          3990
+        ]
+      },
+      {
+        "key": "(((),), ((),), ())",
+        "count": 18077,
+        "min": 180,
+        "max": 999992,
+        "examples": [
+          180,
+          252,
+          300,
+          360
+        ]
+      },
+      {
+        "key": "(((),), (), (), (), ())",
+        "count": 17077,
+        "min": 4620,
+        "max": 999999,
+        "examples": [
+          4620,
+          5460,
+          6930,
+          7140
+        ]
+      },
+      {
+        "key": "((((),),), (), ())",
+        "count": 15866,
+        "min": 240,
+        "max": 999760,
+        "examples": [
+          240,
+          336,
+          528,
+          560
+        ]
+      },
+      {
+        "key": "((((),),), ())",
+        "count": 8999,
+        "min": 48,
+        "max": 999952,
+        "examples": [
+          48,
+          80,
+          112,
+          162
+        ]
+      },
+      {
+        "key": "((((),),), (), (), ())",
+        "count": 8303,
+        "min": 1680,
+        "max": 999984,
+        "examples": [
+          1680,
+          2640,
+          3120,
+          3696
+        ]
+      },
+      {
+        "key": "(((),), ((),), (), (), ())",
+        "count": 4568,
+        "min": 13860,
+        "max": 999810,
+        "examples": [
+          13860,
+          16380,
+          21420,
+          23100
+        ]
+      },
+      {
+        "key": "((((),),), ((),), ())",
+        "count": 4138,
+        "min": 720,
+        "max": 999864,
+        "examples": [
+          720,
+          1008,
+          1200,
+          1584
+        ]
+      },
+      {
+        "key": "(((), ()), (), ())",
+        "count": 3513,
+        "min": 960,
+        "max": 999872,
+        "examples": [
+          960,
+          1344,
+          2112,
+          2240
+        ]
+      },
+      {
+        "key": "((((),),), ((),), (), ())",
+        "count": 3463,
+        "min": 5040,
+        "max": 999936,
+        "examples": [
+          5040,
+          7920,
+          8400,
+          9360
+        ]
+      },
+      {
+        "key": "(((), ()), ())",
+        "count": 2252,
+        "min": 192,
+        "max": 999616,
+        "examples": [
+          192,
+          320,
+          448,
+          704
+        ]
+      },
+      {
+        "key": "(((),), ((),), ((),), ())",
+        "count": 1634,
+        "min": 6300,
+        "max": 999108,
+        "examples": [
+          6300,
+          8820,
+          9900,
+          11700
+        ]
+      }
+    ],
+    "same_exponent_structures_ignoring_columns": [
+      {
+        "key": "(1, 1)",
+        "count": 209867,
+        "min": 6,
+        "max": 999997,
+        "examples": [
+          6,
+          10,
+          14,
+          15
+        ]
+      },
+      {
+        "key": "(1, 1, 1)",
+        "count": 206964,
+        "min": 30,
+        "max": 999994,
+        "examples": [
+          30,
+          42,
+          66,
+          70
+        ]
+      },
+      {
+        "key": "(1, 1, 1, 1)",
+        "count": 92966,
+        "min": 210,
+        "max": 999957,
+        "examples": [
+          210,
+          330,
+          390,
+          462
+        ]
+      },
+      {
+        "key": "(1, 1, 2)",
+        "count": 87338,
+        "min": 60,
+        "max": 999998,
+        "examples": [
+          60,
+          84,
+          90,
+          126
+        ]
+      },
+      {
+        "key": "(1,)",
+        "count": 78498,
+        "min": 2,
+        "max": 999983,
+        "examples": [
+          2,
+          3,
+          5,
+          7
+        ]
+      },
+      {
+        "key": "(1, 1, 1, 2)",
+        "count": 55930,
+        "min": 420,
+        "max": 999996,
+        "examples": [
+          420,
+          630,
+          660,
+          780
+        ]
+      },
+      {
+        "key": "(1, 2)",
+        "count": 43864,
+        "min": 12,
+        "max": 999981,
+        "examples": [
+          12,
+          18,
+          20,
+          28
+        ]
+      },
+      {
+        "key": "(1, 1, 3)",
+        "count": 33201,
+        "min": 120,
+        "max": 999976,
+        "examples": [
+          120,
+          168,
+          264,
+          270
+        ]
+      },
+      {
+        "key": "(1, 1, 1, 3)",
+        "count": 19538,
+        "min": 840,
+        "max": 999912,
+        "examples": [
+          840,
+          1320,
+          1560,
+          1848
+        ]
+      },
+      {
+        "key": "(1, 1, 1, 1, 1)",
+        "count": 18387,
+        "min": 2310,
+        "max": 999978,
+        "examples": [
+          2310,
+          2730,
+          3570,
+          3990
+        ]
+      },
+      {
+        "key": "(1, 3)",
+        "count": 17459,
+        "min": 24,
+        "max": 999949,
+        "examples": [
+          24,
+          40,
+          54,
+          56
+        ]
+      },
+      {
+        "key": "(1, 1, 4)",
+        "count": 14676,
+        "min": 240,
+        "max": 999760,
+        "examples": [
+          240,
+          336,
+          528,
+          560
+        ]
+      },
+      {
+        "key": "(1, 1, 1, 1, 2)",
+        "count": 12753,
+        "min": 4620,
+        "max": 999990,
+        "examples": [
+          4620,
+          5460,
+          6930,
+          7140
+        ]
+      },
+      {
+        "key": "(1, 1, 2, 2)",
+        "count": 10282,
+        "min": 1260,
+        "max": 999940,
+        "examples": [
+          1260,
+          1980,
+          2100,
+          2340
+        ]
+      },
+      {
+        "key": "(1, 2, 2)",
+        "count": 8629,
+        "min": 180,
+        "max": 999828,
+        "examples": [
+          180,
+          252,
+          300,
+          396
+        ]
+      },
+      {
+        "key": "(1, 4)",
+        "count": 8115,
+        "min": 48,
+        "max": 999952,
+        "examples": [
+          48,
+          80,
+          112,
+          162
+        ]
+      },
+      {
+        "key": "(1, 1, 1, 4)",
+        "count": 7930,
+        "min": 1680,
+        "max": 999984,
+        "examples": [
+          1680,
+          2640,
+          3120,
+          3696
+        ]
+      },
+      {
+        "key": "(1, 1, 5)",
+        "count": 6883,
+        "min": 480,
+        "max": 999945,
+        "examples": [
+          480,
+          672,
+          1056,
+          1120
+        ]
+      },
+      {
+        "key": "(1, 1, 2, 3)",
+        "count": 6648,
+        "min": 2520,
+        "max": 999972,
+        "examples": [
+          2520,
+          3780,
+          3960,
+          4200
+        ]
+      },
+      {
+        "key": "(1, 2, 3)",
+        "count": 6185,
+        "min": 360,
+        "max": 999992,
+        "examples": [
+          360,
+          504,
+          540,
+          600
+        ]
+      }
+    ],
+    "same_shape_with_dag_multiplicity": [
+      {
+        "key": "(((), 2),)",
+        "count": 209867,
+        "min": 6,
+        "max": 999997,
+        "examples": [
+          6,
+          10,
+          14,
+          15
+        ]
+      },
+      {
+        "key": "(((), 3),)",
+        "count": 206964,
+        "min": 30,
+        "max": 999994,
+        "examples": [
+          30,
+          42,
+          66,
+          70
+        ]
+      },
+      {
+        "key": "((((),), 1), ((), 2))",
+        "count": 129150,
+        "min": 60,
+        "max": 999998,
+        "examples": [
+          60,
+          84,
+          90,
+          120
+        ]
+      },
+      {
+        "key": "(((), 4),)",
+        "count": 92966,
+        "min": 210,
+        "max": 999957,
+        "examples": [
+          210,
+          330,
+          390,
+          462
+        ]
+      },
+      {
+        "key": "((((),), 1), ((), 3))",
+        "count": 79485,
+        "min": 420,
+        "max": 999996,
+        "examples": [
+          420,
+          630,
+          660,
+          780
+        ]
+      },
+      {
+        "key": "(((), 1),)",
+        "count": 78498,
+        "min": 2,
+        "max": 999983,
+        "examples": [
+          2,
+          3,
+          5,
+          7
+        ]
+      },
+      {
+        "key": "((((),), 1), ((), 1))",
+        "count": 66543,
+        "min": 12,
+        "max": 999981,
+        "examples": [
+          12,
+          18,
+          20,
+          24
+        ]
+      },
+      {
+        "key": "((((),), 2), ((), 2))",
+        "count": 19479,
+        "min": 1260,
+        "max": 999972,
+        "examples": [
+          1260,
+          1980,
+          2100,
+          2340
+        ]
+      },
+      {
+        "key": "(((), 5),)",
+        "count": 18387,
+        "min": 2310,
+        "max": 999978,
+        "examples": [
+          2310,
+          2730,
+          3570,
+          3990
+        ]
+      },
+      {
+        "key": "((((),), 2), ((), 1))",
+        "count": 18077,
+        "min": 180,
+        "max": 999992,
+        "examples": [
+          180,
+          252,
+          300,
+          360
+        ]
+      },
+      {
+        "key": "((((),), 1), ((), 4))",
+        "count": 17077,
+        "min": 4620,
+        "max": 999999,
+        "examples": [
+          4620,
+          5460,
+          6930,
+          7140
+        ]
+      },
+      {
+        "key": "(((((),),), 1), ((), 2))",
+        "count": 15866,
+        "min": 240,
+        "max": 999760,
+        "examples": [
+          240,
+          336,
+          528,
+          560
+        ]
+      },
+      {
+        "key": "(((((),),), 1), ((), 1))",
+        "count": 8999,
+        "min": 48,
+        "max": 999952,
+        "examples": [
+          48,
+          80,
+          112,
+          162
+        ]
+      },
+      {
+        "key": "(((((),),), 1), ((), 3))",
+        "count": 8303,
+        "min": 1680,
+        "max": 999984,
+        "examples": [
+          1680,
+          2640,
+          3120,
+          3696
+        ]
+      },
+      {
+        "key": "((((),), 2), ((), 3))",
+        "count": 4568,
+        "min": 13860,
+        "max": 999810,
+        "examples": [
+          13860,
+          16380,
+          21420,
+          23100
+        ]
+      },
+      {
+        "key": "(((((),),), 1), (((),), 1), ((), 1))",
+        "count": 4138,
+        "min": 720,
+        "max": 999864,
+        "examples": [
+          720,
+          1008,
+          1200,
+          1584
+        ]
+      },
+      {
+        "key": "((((), ()), 1), ((), 2))",
+        "count": 3513,
+        "min": 960,
+        "max": 999872,
+        "examples": [
+          960,
+          1344,
+          2112,
+          2240
+        ]
+      },
+      {
+        "key": "(((((),),), 1), (((),), 1), ((), 2))",
+        "count": 3463,
+        "min": 5040,
+        "max": 999936,
+        "examples": [
+          5040,
+          7920,
+          8400,
+          9360
+        ]
+      },
+      {
+        "key": "((((), ()), 1), ((), 1))",
+        "count": 2252,
+        "min": 192,
+        "max": 999616,
+        "examples": [
+          192,
+          320,
+          448,
+          704
+        ]
+      },
+      {
+        "key": "((((),), 3), ((), 1))",
+        "count": 1634,
+        "min": 6300,
+        "max": 999108,
+        "examples": [
+          6300,
+          8820,
+          9900,
+          11700
+        ]
+      }
+    ],
+    "same_depth_branching_signature": [
+      {
+        "key": "(1, 2, 2, 3)",
+        "count": 209867,
+        "min": 6,
+        "max": 999997,
+        "examples": [
+          6,
+          10,
+          14,
+          15
+        ]
+      },
+      {
+        "key": "(1, 3, 3, 4)",
+        "count": 206964,
+        "min": 30,
+        "max": 999994,
+        "examples": [
+          30,
+          42,
+          66,
+          70
+        ]
+      },
+      {
+        "key": "(2, 3, 3, 5)",
+        "count": 129150,
+        "min": 60,
+        "max": 999998,
+        "examples": [
+          60,
+          84,
+          90,
+          120
+        ]
+      },
+      {
+        "key": "(1, 4, 4, 5)",
+        "count": 92966,
+        "min": 210,
+        "max": 999957,
+        "examples": [
+          210,
+          330,
+          390,
+          462
+        ]
+      },
+      {
+        "key": "(2, 4, 4, 6)",
+        "count": 79485,
+        "min": 420,
+        "max": 999996,
+        "examples": [
+          420,
+          630,
+          660,
+          780
+        ]
+      },
+      {
+        "key": "(1, 1, 1, 2)",
+        "count": 78498,
+        "min": 2,
+        "max": 999983,
+        "examples": [
+          2,
+          3,
+          5,
+          7
+        ]
+      },
+      {
+        "key": "(2, 2, 2, 4)",
+        "count": 66543,
+        "min": 12,
+        "max": 999981,
+        "examples": [
+          12,
+          18,
+          20,
+          24
+        ]
+      },
+      {
+        "key": "(2, 4, 4, 7)",
+        "count": 19479,
+        "min": 1260,
+        "max": 999972,
+        "examples": [
+          1260,
+          1980,
+          2100,
+          2340
+        ]
+      },
+      {
+        "key": "(1, 5, 5, 6)",
+        "count": 18387,
+        "min": 2310,
+        "max": 999978,
+        "examples": [
+          2310,
+          2730,
+          3570,
+          3990
+        ]
+      },
+      {
+        "key": "(2, 3, 3, 6)",
+        "count": 18077,
+        "min": 180,
+        "max": 999992,
+        "examples": [
+          180,
+          252,
+          300,
+          360
+        ]
+      },
+      {
+        "key": "(2, 5, 5, 7)",
+        "count": 17077,
+        "min": 4620,
+        "max": 999999,
+        "examples": [
+          4620,
+          5460,
+          6930,
+          7140
+        ]
+      },
+      {
+        "key": "(3, 3, 3, 6)",
+        "count": 15866,
+        "min": 240,
+        "max": 999760,
+        "examples": [
+          240,
+          336,
+          528,
+          560
+        ]
+      },
+      {
+        "key": "(3, 2, 2, 5)",
+        "count": 8999,
+        "min": 48,
+        "max": 999952,
+        "examples": [
+          48,
+          80,
+          112,
+          162
+        ]
+      },
+      {
+        "key": "(3, 4, 4, 7)",
+        "count": 8303,
+        "min": 1680,
+        "max": 999984,
+        "examples": [
+          1680,
+          2640,
+          3120,
+          3696
+        ]
+      },
+      {
+        "key": "(2, 5, 5, 8)",
+        "count": 4568,
+        "min": 13860,
+        "max": 999810,
+        "examples": [
+          13860,
+          16380,
+          21420,
+          23100
+        ]
+      },
+      {
+        "key": "(3, 3, 3, 7)",
+        "count": 4138,
+        "min": 720,
+        "max": 999864,
+        "examples": [
+          720,
+          1008,
+          1200,
+          1584
+        ]
+      },
+      {
+        "key": "(2, 3, 4, 6)",
+        "count": 3513,
+        "min": 960,
+        "max": 999872,
+        "examples": [
+          960,
+          1344,
+          2112,
+          2240
+        ]
+      },
+      {
+        "key": "(3, 4, 4, 8)",
+        "count": 3463,
+        "min": 5040,
+        "max": 999936,
+        "examples": [
+          5040,
+          7920,
+          8400,
+          9360
+        ]
+      },
+      {
+        "key": "(2, 2, 3, 5)",
+        "count": 2252,
+        "min": 192,
+        "max": 999616,
+        "examples": [
+          192,
+          320,
+          448,
+          704
+        ]
+      },
+      {
+        "key": "(2, 4, 4, 8)",
+        "count": 1634,
+        "min": 6300,
+        "max": 999108,
+        "examples": [
+          6300,
+          8820,
+          9900,
+          11700
+        ]
+      }
+    ]
+  },
+  "addition": {
+    "scope": "For every anchor, pair it with every integer 1..N; also anchor=1 is the complete successor map.",
+    "omitted": "All N^2 ordered pairs would be 10^12 pairs at N=10^6 and are not materialized.",
+    "sweeps": [
+      {
+        "anchor": 1,
+        "pairs": 1000000,
+        "prime_results": 78498,
+        "perfect_power_results": 1110,
+        "height_delta": {
+          "-3": 6,
+          "-2": 34303,
+          "-1": 260049,
+          "0": 411294,
+          "1": 260029,
+          "2": 34312,
+          "3": 7
+        },
+        "node_delta": {
+          "-8": 22,
+          "-7": 555,
+          "-6": 4139,
+          "-5": 16885,
+          "-4": 44498,
+          "-3": 82890,
+          "-2": 122365,
+          "-1": 149214,
+          "0": 158785,
+          "1": 149491,
+          "2": 122018,
+          "3": 83185,
+          "4": 44290,
+          "5": 16876,
+          "6": 4225,
+          "7": 540,
+          "8": 22
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 43330,
+            "example": [
+              230,
+              231
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 37346,
+            "example": [
+              65,
+              66
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 37343,
+            "example": [
+              105,
+              106
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 9,
+            "count": 32953,
+            "example": [
+              119,
+              120
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 3,
+            "count": 32812,
+            "example": [
+              84,
+              85
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 6,
+            "count": 30228,
+            "example": [
+              594,
+              595
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 9,
+            "count": 30088,
+            "example": [
+              455,
+              456
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 16,
+            "count": 26098,
+            "example": [
+              629,
+              630
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 3,
+            "count": 26075,
+            "example": [
+              780,
+              781
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 3,
+            "count": 24744,
+            "example": [
+              390,
+              391
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 14,
+            "count": 24712,
+            "example": [
+              209,
+              210
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 23140,
+            "example": [
+              14,
+              15
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 21006,
+            "example": [
+              1869,
+              1870
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 20973,
+            "example": [
+              714,
+              715
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 6,
+            "count": 18439,
+            "example": [
+              2184,
+              2185
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 999599,
+            "sum": 999600,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 990000,
+            "sum": 990001,
+            "node_delta": -8,
+            "height_delta": -2
+          },
+          {
+            "other": 989999,
+            "sum": 990000,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 982800,
+            "sum": 982801,
+            "node_delta": -8,
+            "height_delta": -2
+          },
+          {
+            "other": 970200,
+            "sum": 970201,
+            "node_delta": -8,
+            "height_delta": -1
+          },
+          {
+            "other": 963900,
+            "sum": 963901,
+            "node_delta": -8,
+            "height_delta": -2
+          },
+          {
+            "other": 963899,
+            "sum": 963900,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 942479,
+            "sum": 942480,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 939599,
+            "sum": 939600,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 910799,
+            "sum": 910800,
+            "node_delta": 8,
+            "height_delta": 2
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 2,
+            "sum": 3,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 8,
+            "sum": 9,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 9,
+            "sum": 10,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 14,
+            "sum": 15,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 21,
+            "sum": 22,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 25,
+            "sum": 26,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 26,
+            "sum": 27,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 32,
+            "sum": 33,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 33,
+            "sum": 34,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 34,
+            "sum": 35,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 2,
+        "pairs": 1000000,
+        "prime_results": 78497,
+        "perfect_power_results": 1110,
+        "height_delta": {
+          "-3": 7,
+          "-2": 34305,
+          "-1": 259995,
+          "0": 411391,
+          "1": 259983,
+          "2": 34313,
+          "3": 6
+        },
+        "node_delta": {
+          "-7": 24,
+          "-6": 645,
+          "-5": 5066,
+          "-4": 22240,
+          "-3": 62545,
+          "-2": 122636,
+          "-1": 182901,
+          "0": 208096,
+          "1": 182213,
+          "2": 123544,
+          "3": 62049,
+          "4": 22202,
+          "5": 5166,
+          "6": 657,
+          "7": 16
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 51981,
+            "example": [
+              33,
+              35
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 42539,
+            "example": [
+              285,
+              287
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 42182,
+            "example": [
+              253,
+              255
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 9,
+            "count": 32846,
+            "example": [
+              130,
+              132
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 6,
+            "count": 32777,
+            "example": [
+              168,
+              170
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 28965,
+            "example": [
+              663,
+              665
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 9,
+            "count": 25957,
+            "example": [
+              58,
+              60
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 3,
+            "count": 25911,
+            "example": [
+              60,
+              62
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 21908,
+            "example": [
+              15,
+              17
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 21728,
+            "example": [
+              13,
+              15
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 6,
+            "count": 20318,
+            "example": [
+              103,
+              105
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 9,
+            "count": 20063,
+            "example": [
+              570,
+              572
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 14,
+            "count": 20048,
+            "example": [
+              460,
+              462
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 1,
+            "count": 19977,
+            "example": [
+              105,
+              107
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 6,
+            "count": 19477,
+            "example": [
+              780,
+              782
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 999600,
+            "sum": 999602,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 970200,
+            "sum": 970202,
+            "node_delta": -7,
+            "height_delta": -1
+          },
+          {
+            "other": 942480,
+            "sum": 942482,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 939600,
+            "sum": 939602,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 932400,
+            "sum": 932402,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 926640,
+            "sum": 926642,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 926638,
+            "sum": 926640,
+            "node_delta": 7,
+            "height_delta": 2
+          },
+          {
+            "other": 910800,
+            "sum": 910802,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 907200,
+            "sum": 907202,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 907198,
+            "sum": 907200,
+            "node_delta": 7,
+            "height_delta": 2
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 3,
+            "sum": 5,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 4,
+            "sum": 6,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 5,
+            "sum": 7,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 6,
+            "sum": 8,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 8,
+            "sum": 10,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 11,
+            "sum": 13,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 16,
+            "sum": 18,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 17,
+            "sum": 19,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 18,
+            "sum": 20,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 25,
+            "sum": 27,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 3,
+        "pairs": 1000000,
+        "prime_results": 78497,
+        "perfect_power_results": 1110,
+        "height_delta": {
+          "-3": 7,
+          "-2": 34306,
+          "-1": 260007,
+          "0": 411361,
+          "1": 260003,
+          "2": 34310,
+          "3": 6
+        },
+        "node_delta": {
+          "-7": 41,
+          "-6": 1100,
+          "-5": 8401,
+          "-4": 34145,
+          "-3": 81729,
+          "-2": 132574,
+          "-1": 159701,
+          "0": 164630,
+          "1": 159736,
+          "2": 132412,
+          "3": 81972,
+          "4": 33931,
+          "5": 8492,
+          "6": 1100,
+          "7": 36
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 41086,
+            "example": [
+              30,
+              33
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 41060,
+            "example": [
+              39,
+              42
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 38283,
+            "example": [
+              102,
+              105
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 9,
+            "count": 33380,
+            "example": [
+              57,
+              60
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 33304,
+            "example": [
+              35,
+              38
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 3,
+            "count": 33302,
+            "example": [
+              84,
+              87
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 6,
+            "count": 27471,
+            "example": [
+              228,
+              231
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 9,
+            "count": 27379,
+            "example": [
+              165,
+              168
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 3,
+            "count": 19977,
+            "example": [
+              210,
+              213
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 16,
+            "count": 19753,
+            "example": [
+              417,
+              420
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 3,
+            "count": 19751,
+            "example": [
+              630,
+              633
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 14,
+            "count": 19725,
+            "example": [
+              327,
+              330
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 6,
+            "count": 18031,
+            "example": [
+              660,
+              663
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 16,
+            "count": 17864,
+            "example": [
+              627,
+              630
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 4,
+            "count": 17250,
+            "example": [
+              15,
+              18
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 989997,
+            "sum": 990000,
+            "node_delta": 7,
+            "height_delta": 2
+          },
+          {
+            "other": 982797,
+            "sum": 982800,
+            "node_delta": 7,
+            "height_delta": 2
+          },
+          {
+            "other": 980100,
+            "sum": 980103,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 972400,
+            "sum": 972403,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 968237,
+            "sum": 968240,
+            "node_delta": 7,
+            "height_delta": 2
+          },
+          {
+            "other": 963900,
+            "sum": 963903,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 942480,
+            "sum": 942483,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 942477,
+            "sum": 942480,
+            "node_delta": 7,
+            "height_delta": 2
+          },
+          {
+            "other": 932400,
+            "sum": 932403,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 921200,
+            "sum": 921203,
+            "node_delta": -7,
+            "height_delta": -2
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 2,
+            "sum": 5,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 6,
+            "sum": 9,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 22,
+            "sum": 25,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 32,
+            "sum": 35,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 35,
+            "sum": 38,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 42,
+            "sum": 45,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 46,
+            "sum": 49,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 55,
+            "sum": 58,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 62,
+            "sum": 65,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 63,
+            "sum": 66,
+            "node_delta": 0,
+            "height_delta": -1
+          }
+        ]
+      },
+      {
+        "anchor": 4,
+        "pairs": 1000000,
+        "prime_results": 78497,
+        "perfect_power_results": 1109,
+        "height_delta": {
+          "-2": 6832,
+          "-1": 153669,
+          "0": 678994,
+          "1": 153676,
+          "2": 6829
+        },
+        "node_delta": {
+          "-6": 118,
+          "-5": 2268,
+          "-4": 15144,
+          "-3": 53639,
+          "-2": 121543,
+          "-1": 194450,
+          "0": 225863,
+          "1": 193847,
+          "2": 122226,
+          "3": 53358,
+          "4": 15134,
+          "5": 2285,
+          "6": 125
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 56500,
+            "example": [
+              66,
+              70
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 56433,
+            "example": [
+              6,
+              10
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 54405,
+            "example": [
+              30,
+              34
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 54121,
+            "example": [
+              26,
+              30
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 28742,
+            "example": [
+              570,
+              574
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 28484,
+            "example": [
+              506,
+              510
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 14,
+            "count": 24381,
+            "example": [
+              206,
+              210
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 3,
+            "count": 24078,
+            "example": [
+              210,
+              214
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 9,
+            "count": 23205,
+            "example": [
+              260,
+              264
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 21893,
+            "example": [
+              15,
+              19
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 21877,
+            "example": [
+              2,
+              6
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 6,
+            "count": 20185,
+            "example": [
+              101,
+              105
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 1,
+            "count": 20081,
+            "example": [
+              105,
+              109
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 9,
+            "count": 18297,
+            "example": [
+              86,
+              90
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 3,
+            "count": 18258,
+            "example": [
+              90,
+              94
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 998325,
+            "sum": 998329,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 992250,
+            "sum": 992254,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 992246,
+            "sum": 992250,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 990000,
+            "sum": 990004,
+            "node_delta": -6,
+            "height_delta": -1
+          },
+          {
+            "other": 981221,
+            "sum": 981225,
+            "node_delta": 6,
+            "height_delta": 1
+          },
+          {
+            "other": 974610,
+            "sum": 974614,
+            "node_delta": -6,
+            "height_delta": -1
+          },
+          {
+            "other": 974606,
+            "sum": 974610,
+            "node_delta": 6,
+            "height_delta": 1
+          },
+          {
+            "other": 972405,
+            "sum": 972409,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 970200,
+            "sum": 970204,
+            "node_delta": -6,
+            "height_delta": 0
+          },
+          {
+            "other": 967721,
+            "sum": 967725,
+            "node_delta": 6,
+            "height_delta": 1
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 3,
+            "sum": 7,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 4,
+            "sum": 8,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 6,
+            "sum": 10,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 7,
+            "sum": 11,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 10,
+            "sum": 14,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 12,
+            "sum": 16,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 13,
+            "sum": 17,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 16,
+            "sum": 20,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 19,
+            "sum": 23,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 20,
+            "sum": 24,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 5,
+        "pairs": 1000000,
+        "prime_results": 78496,
+        "perfect_power_results": 1109,
+        "height_delta": {
+          "-3": 7,
+          "-2": 34315,
+          "-1": 259986,
+          "0": 411364,
+          "1": 260023,
+          "2": 34300,
+          "3": 5
+        },
+        "node_delta": {
+          "-7": 168,
+          "-6": 2406,
+          "-5": 13221,
+          "-4": 41054,
+          "-3": 83059,
+          "-2": 125210,
+          "-1": 153245,
+          "0": 163129,
+          "1": 153511,
+          "2": 125119,
+          "3": 83082,
+          "4": 40903,
+          "5": 13358,
+          "6": 2359,
+          "7": 174,
+          "8": 2
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 40954,
+            "example": [
+              105,
+              110
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 38989,
+            "example": [
+              65,
+              70
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 38692,
+            "example": [
+              30,
+              35
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 3,
+            "count": 34003,
+            "example": [
+              60,
+              65
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 9,
+            "count": 33985,
+            "example": [
+              55,
+              60
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 6,
+            "count": 28535,
+            "example": [
+              280,
+              285
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 9,
+            "count": 28335,
+            "example": [
+              255,
+              260
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 27298,
+            "example": [
+              10,
+              15
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 3,
+            "count": 23439,
+            "example": [
+              630,
+              635
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 16,
+            "count": 23428,
+            "example": [
+              415,
+              420
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 3,
+            "count": 22355,
+            "example": [
+              210,
+              215
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 14,
+            "count": 22168,
+            "example": [
+              205,
+              210
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 19461,
+            "example": [
+              385,
+              390
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 19306,
+            "example": [
+              910,
+              915
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 16,
+            "count": 17849,
+            "example": [
+              1015,
+              1020
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 825547,
+            "sum": 825552,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 698539,
+            "sum": 698544,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 999600,
+            "sum": 999605,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 995904,
+            "sum": 995909,
+            "node_delta": -7,
+            "height_delta": -1
+          },
+          {
+            "other": 994896,
+            "sum": 994901,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 994027,
+            "sum": 994032,
+            "node_delta": 7,
+            "height_delta": 2
+          },
+          {
+            "other": 990288,
+            "sum": 990293,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 986832,
+            "sum": 986837,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 986071,
+            "sum": 986076,
+            "node_delta": 7,
+            "height_delta": 1
+          },
+          {
+            "other": 984307,
+            "sum": 984312,
+            "node_delta": 7,
+            "height_delta": 2
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 2,
+            "sum": 7,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 4,
+            "sum": 9,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 9,
+            "sum": 14,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 10,
+            "sum": 15,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 21,
+            "sum": 26,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 22,
+            "sum": 27,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 27,
+            "sum": 32,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 33,
+            "sum": 38,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 34,
+            "sum": 39,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 40,
+            "sum": 45,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 6,
+        "pairs": 1000000,
+        "prime_results": 78496,
+        "perfect_power_results": 1109,
+        "height_delta": {
+          "-3": 7,
+          "-2": 34308,
+          "-1": 260006,
+          "0": 411369,
+          "1": 259983,
+          "2": 34320,
+          "3": 7
+        },
+        "node_delta": {
+          "-6": 48,
+          "-5": 1184,
+          "-4": 10530,
+          "-3": 44356,
+          "-2": 116746,
+          "-1": 204429,
+          "0": 245453,
+          "1": 204327,
+          "2": 116790,
+          "3": 44462,
+          "4": 10384,
+          "5": 1247,
+          "6": 44
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 61195,
+            "example": [
+              15,
+              21
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 6,
+            "count": 40233,
+            "example": [
+              60,
+              66
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 9,
+            "count": 39964,
+            "example": [
+              78,
+              84
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 37453,
+            "example": [
+              159,
+              165
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 37397,
+            "example": [
+              105,
+              111
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 31659,
+            "example": [
+              29,
+              35
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 31562,
+            "example": [
+              35,
+              41
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 9,
+            "count": 26565,
+            "example": [
+              134,
+              140
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 3,
+            "count": 26423,
+            "example": [
+              140,
+              146
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 25325,
+            "example": [
+              429,
+              435
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 4,
+            "count": 24712,
+            "example": [
+              70,
+              76
+            ]
+          },
+          {
+            "source_shape_id": 4,
+            "target_shape_id": 6,
+            "count": 24544,
+            "example": [
+              24,
+              30
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 9,
+            "count": 20882,
+            "example": [
+              510,
+              516
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 14,
+            "count": 20837,
+            "example": [
+              204,
+              210
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 6,
+            "count": 18748,
+            "example": [
+              420,
+              426
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 999600,
+            "sum": 999606,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 991754,
+            "sum": 991760,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 990000,
+            "sum": 990006,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 989994,
+            "sum": 990000,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 980100,
+            "sum": 980106,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 972400,
+            "sum": 972406,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 968240,
+            "sum": 968246,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 968234,
+            "sum": 968240,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 963900,
+            "sum": 963906,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 963894,
+            "sum": 963900,
+            "node_delta": 6,
+            "height_delta": 2
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 4,
+            "sum": 10,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 5,
+            "sum": 11,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 7,
+            "sum": 13,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 8,
+            "sum": 14,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 9,
+            "sum": 15,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 11,
+            "sum": 17,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 12,
+            "sum": 18,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 13,
+            "sum": 19,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 15,
+            "sum": 21,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 17,
+            "sum": 23,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 10,
+        "pairs": 1000000,
+        "prime_results": 78495,
+        "perfect_power_results": 1107,
+        "height_delta": {
+          "-3": 6,
+          "-2": 34318,
+          "-1": 259985,
+          "0": 411371,
+          "1": 260008,
+          "2": 34305,
+          "3": 7
+        },
+        "node_delta": {
+          "-7": 1,
+          "-6": 191,
+          "-5": 2790,
+          "-4": 16725,
+          "-3": 56198,
+          "-2": 122272,
+          "-1": 191517,
+          "0": 220623,
+          "1": 191381,
+          "2": 122515,
+          "3": 56075,
+          "4": 16706,
+          "5": 2820,
+          "6": 185,
+          "7": 1
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 55668,
+            "example": [
+              55,
+              65
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 40336,
+            "example": [
+              105,
+              115
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 40147,
+            "example": [
+              95,
+              105
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 9,
+            "count": 34885,
+            "example": [
+              110,
+              120
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 6,
+            "count": 34875,
+            "example": [
+              60,
+              70
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 27961,
+            "example": [
+              455,
+              465
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 9,
+            "count": 26555,
+            "example": [
+              74,
+              84
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 3,
+            "count": 26506,
+            "example": [
+              84,
+              94
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 25807,
+            "example": [
+              5,
+              15
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 25702,
+            "example": [
+              21,
+              31
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 9,
+            "count": 19954,
+            "example": [
+              210,
+              220
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 14,
+            "count": 19928,
+            "example": [
+              380,
+              390
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 1,
+            "count": 19500,
+            "example": [
+              231,
+              241
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 6,
+            "count": 19486,
+            "example": [
+              263,
+              273
+            ]
+          },
+          {
+            "source_shape_id": 4,
+            "target_shape_id": 6,
+            "count": 19474,
+            "example": [
+              20,
+              30
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 853776,
+            "sum": 853786,
+            "node_delta": -7,
+            "height_delta": -2
+          },
+          {
+            "other": 825542,
+            "sum": 825552,
+            "node_delta": 7,
+            "height_delta": 2
+          },
+          {
+            "other": 999600,
+            "sum": 999610,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 996912,
+            "sum": 996922,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 996326,
+            "sum": 996336,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 995904,
+            "sum": 995914,
+            "node_delta": -6,
+            "height_delta": -1
+          },
+          {
+            "other": 994022,
+            "sum": 994032,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 993158,
+            "sum": 993168,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 991116,
+            "sum": 991126,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 990288,
+            "sum": 990298,
+            "node_delta": -6,
+            "height_delta": -2
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 3,
+            "sum": 13,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 4,
+            "sum": 14,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 7,
+            "sum": 17,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 13,
+            "sum": 23,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 15,
+            "sum": 25,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 18,
+            "sum": 28,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 19,
+            "sum": 29,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 20,
+            "sum": 30,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 22,
+            "sum": 32,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 25,
+            "sum": 35,
+            "node_delta": 0,
+            "height_delta": -1
+          }
+        ]
+      },
+      {
+        "anchor": 12,
+        "pairs": 1000000,
+        "prime_results": 78494,
+        "perfect_power_results": 1107,
+        "height_delta": {
+          "-2": 6841,
+          "-1": 153652,
+          "0": 679000,
+          "1": 153680,
+          "2": 6827
+        },
+        "node_delta": {
+          "-5": 200,
+          "-4": 4494,
+          "-3": 30277,
+          "-2": 106018,
+          "-1": 220066,
+          "0": 278125,
+          "1": 219482,
+          "2": 106444,
+          "3": 30220,
+          "4": 4470,
+          "5": 204
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 69937,
+            "example": [
+              10,
+              22
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 56958,
+            "example": [
+              30,
+              42
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 54783,
+            "example": [
+              70,
+              82
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 54674,
+            "example": [
+              58,
+              70
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 31749,
+            "example": [
+              35,
+              47
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 31592,
+            "example": [
+              2,
+              14
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 25378,
+            "example": [
+              318,
+              330
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 25162,
+            "example": [
+              210,
+              222
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 9,
+            "count": 24938,
+            "example": [
+              120,
+              132
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 6,
+            "count": 18690,
+            "example": [
+              373,
+              385
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 1,
+            "count": 18473,
+            "example": [
+              385,
+              397
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 3,
+            "count": 18183,
+            "example": [
+              910,
+              922
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 6,
+            "count": 18094,
+            "example": [
+              90,
+              102
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 14,
+            "count": 18001,
+            "example": [
+              758,
+              770
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 9,
+            "count": 17948,
+            "example": [
+              78,
+              90
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 999588,
+            "sum": 999600,
+            "node_delta": 5,
+            "height_delta": 1
+          },
+          {
+            "other": 998325,
+            "sum": 998337,
+            "node_delta": -5,
+            "height_delta": -2
+          },
+          {
+            "other": 997413,
+            "sum": 997425,
+            "node_delta": 5,
+            "height_delta": 1
+          },
+          {
+            "other": 995225,
+            "sum": 995237,
+            "node_delta": -5,
+            "height_delta": -1
+          },
+          {
+            "other": 994455,
+            "sum": 994467,
+            "node_delta": -5,
+            "height_delta": -1
+          },
+          {
+            "other": 994163,
+            "sum": 994175,
+            "node_delta": 5,
+            "height_delta": 1
+          },
+          {
+            "other": 991760,
+            "sum": 991772,
+            "node_delta": -5,
+            "height_delta": -1
+          },
+          {
+            "other": 990675,
+            "sum": 990687,
+            "node_delta": -5,
+            "height_delta": -1
+          },
+          {
+            "other": 989988,
+            "sum": 990000,
+            "node_delta": 5,
+            "height_delta": 1
+          },
+          {
+            "other": 983113,
+            "sum": 983125,
+            "node_delta": 5,
+            "height_delta": 2
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 5,
+            "sum": 17,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 7,
+            "sum": 19,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 9,
+            "sum": 21,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 10,
+            "sum": 22,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 11,
+            "sum": 23,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 12,
+            "sum": 24,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 14,
+            "sum": 26,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 15,
+            "sum": 27,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 16,
+            "sum": 28,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 17,
+            "sum": 29,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 60,
+        "pairs": 1000000,
+        "prime_results": 78485,
+        "perfect_power_results": 1101,
+        "height_delta": {
+          "-2": 6830,
+          "-1": 153679,
+          "0": 678970,
+          "1": 153702,
+          "2": 6819
+        },
+        "node_delta": {
+          "-5": 7,
+          "-4": 1221,
+          "-3": 17841,
+          "-2": 91968,
+          "-1": 232568,
+          "0": 312735,
+          "1": 232656,
+          "2": 91853,
+          "3": 17952,
+          "4": 1190,
+          "5": 9
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 76158,
+            "example": [
+              14,
+              74
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 59885,
+            "example": [
+              42,
+              102
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 54308,
+            "example": [
+              154,
+              214
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 54278,
+            "example": [
+              6,
+              66
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 35513,
+            "example": [
+              77,
+              137
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 35502,
+            "example": [
+              2,
+              62
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 9,
+            "count": 25810,
+            "example": [
+              60,
+              120
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 25044,
+            "example": [
+              402,
+              462
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 24923,
+            "example": [
+              546,
+              606
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 1,
+            "count": 21830,
+            "example": [
+              7,
+              67
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 6,
+            "count": 20396,
+            "example": [
+              126,
+              186
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 9,
+            "count": 20310,
+            "example": [
+              30,
+              90
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 14,
+            "count": 15818,
+            "example": [
+              330,
+              390
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 6,
+            "count": 15174,
+            "example": [
+              941,
+              1001
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 1,
+            "count": 15110,
+            "example": [
+              1001,
+              1061
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 960498,
+            "sum": 960558,
+            "node_delta": -5,
+            "height_delta": -2
+          },
+          {
+            "other": 960438,
+            "sum": 960498,
+            "node_delta": 5,
+            "height_delta": 2
+          },
+          {
+            "other": 907137,
+            "sum": 907197,
+            "node_delta": -5,
+            "height_delta": -1
+          },
+          {
+            "other": 891891,
+            "sum": 891951,
+            "node_delta": -5,
+            "height_delta": -2
+          },
+          {
+            "other": 877089,
+            "sum": 877149,
+            "node_delta": 5,
+            "height_delta": 2
+          },
+          {
+            "other": 853776,
+            "sum": 853836,
+            "node_delta": -5,
+            "height_delta": -1
+          },
+          {
+            "other": 853716,
+            "sum": 853776,
+            "node_delta": 5,
+            "height_delta": 1
+          },
+          {
+            "other": 829521,
+            "sum": 829581,
+            "node_delta": -5,
+            "height_delta": -2
+          },
+          {
+            "other": 829461,
+            "sum": 829521,
+            "node_delta": 5,
+            "height_delta": 2
+          },
+          {
+            "other": 825492,
+            "sum": 825552,
+            "node_delta": 5,
+            "height_delta": 1
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 7,
+            "sum": 67,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 9,
+            "sum": 69,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 11,
+            "sum": 71,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 13,
+            "sum": 73,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 14,
+            "sum": 74,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 16,
+            "sum": 76,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 18,
+            "sum": 78,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 19,
+            "sum": 79,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 22,
+            "sum": 82,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 23,
+            "sum": 83,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 100,
+        "pairs": 1000000,
+        "prime_results": 78479,
+        "perfect_power_results": 1098,
+        "height_delta": {
+          "-2": 6027,
+          "-1": 134238,
+          "0": 719458,
+          "1": 134261,
+          "2": 6016
+        },
+        "node_delta": {
+          "-6": 7,
+          "-5": 653,
+          "-4": 8491,
+          "-3": 43392,
+          "-2": 119095,
+          "-1": 205805,
+          "0": 244860,
+          "1": 206261,
+          "2": 118832,
+          "3": 43439,
+          "4": 8509,
+          "5": 654,
+          "6": 2
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 62526,
+            "example": [
+              6,
+              106
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 60593,
+            "example": [
+              30,
+              130
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 55716,
+            "example": [
+              10,
+              110
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 55657,
+            "example": [
+              42,
+              142
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 30720,
+            "example": [
+              210,
+              310
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 30686,
+            "example": [
+              110,
+              210
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 9,
+            "count": 26490,
+            "example": [
+              120,
+              220
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 25842,
+            "example": [
+              11,
+              111
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 25636,
+            "example": [
+              39,
+              139
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 14,
+            "count": 22439,
+            "example": [
+              362,
+              462
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 3,
+            "count": 22370,
+            "example": [
+              462,
+              562
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 1,
+            "count": 19706,
+            "example": [
+              231,
+              331
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 6,
+            "count": 19478,
+            "example": [
+              2,
+              102
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 14,
+            "count": 17748,
+            "example": [
+              770,
+              870
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 16,
+            "count": 16386,
+            "example": [
+              680,
+              780
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 960498,
+            "sum": 960598,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 907137,
+            "sum": 907237,
+            "node_delta": -6,
+            "height_delta": -1
+          },
+          {
+            "other": 891891,
+            "sum": 891991,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 825552,
+            "sum": 825652,
+            "node_delta": -6,
+            "height_delta": -1
+          },
+          {
+            "other": 819719,
+            "sum": 819819,
+            "node_delta": 6,
+            "height_delta": 1
+          },
+          {
+            "other": 693693,
+            "sum": 693793,
+            "node_delta": -6,
+            "height_delta": -1
+          },
+          {
+            "other": 567567,
+            "sum": 567667,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 567467,
+            "sum": 567567,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 480249,
+            "sum": 480349,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 999999,
+            "sum": 1000099,
+            "node_delta": -5,
+            "height_delta": -1
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 3,
+            "sum": 103,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 6,
+            "sum": 106,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 7,
+            "sum": 107,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 13,
+            "sum": 113,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 15,
+            "sum": 115,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 16,
+            "sum": 116,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 21,
+            "sum": 121,
+            "node_delta": 0,
+            "height_delta": 1
+          },
+          {
+            "other": 22,
+            "sum": 122,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 24,
+            "sum": 124,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 25,
+            "sum": 125,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 420,
+        "pairs": 1000000,
+        "prime_results": 78451,
+        "perfect_power_results": 1083,
+        "height_delta": {
+          "-2": 6830,
+          "-1": 153675,
+          "0": 678981,
+          "1": 153690,
+          "2": 6824
+        },
+        "node_delta": {
+          "-4": 273,
+          "-3": 9984,
+          "-2": 79013,
+          "-1": 240185,
+          "0": 340875,
+          "1": 240255,
+          "2": 79090,
+          "3": 10083,
+          "4": 242
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 80970,
+            "example": [
+              26,
+              446
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 63428,
+            "example": [
+              78,
+              498
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 53989,
+            "example": [
+              6,
+              426
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 53908,
+            "example": [
+              286,
+              706
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 37199,
+            "example": [
+              143,
+              563
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 37143,
+            "example": [
+              2,
+              422
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 9,
+            "count": 26603,
+            "example": [
+              60,
+              480
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 1,
+            "count": 26202,
+            "example": [
+              11,
+              431
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 24904,
+            "example": [
+              42,
+              462
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 24739,
+            "example": [
+              1122,
+              1542
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 6,
+            "count": 22114,
+            "example": [
+              198,
+              618
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 9,
+            "count": 21966,
+            "example": [
+              70,
+              490
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 14,
+            "count": 18287,
+            "example": [
+              510,
+              930
+            ]
+          },
+          {
+            "source_shape_id": 4,
+            "target_shape_id": 9,
+            "count": 14997,
+            "example": [
+              20,
+              440
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 4,
+            "count": 14993,
+            "example": [
+              220,
+              640
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 999930,
+            "sum": 1000350,
+            "node_delta": 4,
+            "height_delta": 2
+          },
+          {
+            "other": 999436,
+            "sum": 999856,
+            "node_delta": 4,
+            "height_delta": 1
+          },
+          {
+            "other": 997425,
+            "sum": 997845,
+            "node_delta": -4,
+            "height_delta": -1
+          },
+          {
+            "other": 997005,
+            "sum": 997425,
+            "node_delta": 4,
+            "height_delta": 1
+          },
+          {
+            "other": 996336,
+            "sum": 996756,
+            "node_delta": -4,
+            "height_delta": -1
+          },
+          {
+            "other": 994629,
+            "sum": 995049,
+            "node_delta": 4,
+            "height_delta": 1
+          },
+          {
+            "other": 993168,
+            "sum": 993588,
+            "node_delta": -4,
+            "height_delta": -1
+          },
+          {
+            "other": 992748,
+            "sum": 993168,
+            "node_delta": 4,
+            "height_delta": 1
+          },
+          {
+            "other": 992559,
+            "sum": 992979,
+            "node_delta": 4,
+            "height_delta": 2
+          },
+          {
+            "other": 991287,
+            "sum": 991707,
+            "node_delta": -4,
+            "height_delta": -1
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 11,
+            "sum": 431,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 13,
+            "sum": 433,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 16,
+            "sum": 436,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 18,
+            "sum": 438,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 19,
+            "sum": 439,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 23,
+            "sum": 443,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 25,
+            "sum": 445,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 26,
+            "sum": 446,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 27,
+            "sum": 447,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 29,
+            "sum": 449,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 1000,
+        "pairs": 1000000,
+        "prime_results": 78405,
+        "perfect_power_results": 1070,
+        "height_delta": {
+          "-2": 6025,
+          "-1": 134242,
+          "0": 719466,
+          "1": 134238,
+          "2": 6029
+        },
+        "node_delta": {
+          "-6": 6,
+          "-5": 663,
+          "-4": 8558,
+          "-3": 43706,
+          "-2": 118857,
+          "-1": 205745,
+          "0": 244257,
+          "1": 206482,
+          "2": 118628,
+          "3": 43814,
+          "4": 8630,
+          "5": 648,
+          "6": 6
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 62464,
+            "example": [
+              6,
+              1006
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 60441,
+            "example": [
+              30,
+              1030
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 55865,
+            "example": [
+              10,
+              1010
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 55696,
+            "example": [
+              42,
+              1042
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 30851,
+            "example": [
+              110,
+              1110
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 30739,
+            "example": [
+              390,
+              1390
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 9,
+            "count": 26259,
+            "example": [
+              60,
+              1060
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 25692,
+            "example": [
+              3,
+              1003
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 25626,
+            "example": [
+              21,
+              1021
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 3,
+            "count": 22428,
+            "example": [
+              546,
+              1546
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 14,
+            "count": 22388,
+            "example": [
+              122,
+              1122
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 6,
+            "count": 19549,
+            "example": [
+              2,
+              1002
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 1,
+            "count": 19527,
+            "example": [
+              231,
+              1231
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 14,
+            "count": 17718,
+            "example": [
+              330,
+              1330
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 16,
+            "count": 16422,
+            "example": [
+              140,
+              1140
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 979343,
+            "sum": 980343,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 960498,
+            "sum": 961498,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 959498,
+            "sum": 960498,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 907137,
+            "sum": 908137,
+            "node_delta": -6,
+            "height_delta": -1
+          },
+          {
+            "other": 876149,
+            "sum": 877149,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 825552,
+            "sum": 826552,
+            "node_delta": -6,
+            "height_delta": -1
+          },
+          {
+            "other": 824552,
+            "sum": 825552,
+            "node_delta": 6,
+            "height_delta": 1
+          },
+          {
+            "other": 818819,
+            "sum": 819819,
+            "node_delta": 6,
+            "height_delta": 1
+          },
+          {
+            "other": 742203,
+            "sum": 743203,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 698544,
+            "sum": 699544,
+            "node_delta": -6,
+            "height_delta": -1
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 6,
+            "sum": 1006,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 13,
+            "sum": 1013,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 16,
+            "sum": 1016,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 19,
+            "sum": 1019,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 24,
+            "sum": 1024,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 27,
+            "sum": 1027,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 28,
+            "sum": 1028,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 30,
+            "sum": 1030,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 31,
+            "sum": 1031,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 36,
+            "sum": 1036,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 2520,
+        "pairs": 1000000,
+        "prime_results": 78324,
+        "perfect_power_results": 1047,
+        "height_delta": {
+          "-2": 1113,
+          "-1": 95983,
+          "0": 805812,
+          "1": 95973,
+          "2": 1119
+        },
+        "node_delta": {
+          "-4": 32,
+          "-3": 5289,
+          "-2": 65653,
+          "-1": 244336,
+          "0": 368067,
+          "1": 245213,
+          "2": 66139,
+          "3": 5243,
+          "4": 28
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 86113,
+            "example": [
+              34,
+              2554
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 77244,
+            "example": [
+              66,
+              2586
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 60747,
+            "example": [
+              6,
+              2526
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 60621,
+            "example": [
+              374,
+              2894
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 9,
+            "count": 39008,
+            "example": [
+              156,
+              2676
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 37292,
+            "example": [
+              13,
+              2533
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 37056,
+            "example": [
+              143,
+              2663
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 32381,
+            "example": [
+              858,
+              3378
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 32379,
+            "example": [
+              42,
+              2562
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 14,
+            "count": 26658,
+            "example": [
+              390,
+              2910
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 1,
+            "count": 26175,
+            "example": [
+              11,
+              2531
+            ]
+          },
+          {
+            "source_shape_id": 4,
+            "target_shape_id": 9,
+            "count": 21037,
+            "example": [
+              12,
+              2532
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 4,
+            "count": 20755,
+            "example": [
+              572,
+              3092
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 16,
+            "count": 19616,
+            "example": [
+              60,
+              2580
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 9,
+            "count": 19502,
+            "example": [
+              1716,
+              4236
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 979693,
+            "sum": 982213,
+            "node_delta": -4,
+            "height_delta": -1
+          },
+          {
+            "other": 977075,
+            "sum": 979595,
+            "node_delta": -4,
+            "height_delta": -1
+          },
+          {
+            "other": 974555,
+            "sum": 977075,
+            "node_delta": 4,
+            "height_delta": 1
+          },
+          {
+            "other": 972400,
+            "sum": 974920,
+            "node_delta": -4,
+            "height_delta": -1
+          },
+          {
+            "other": 969880,
+            "sum": 972400,
+            "node_delta": 4,
+            "height_delta": 1
+          },
+          {
+            "other": 950521,
+            "sum": 953041,
+            "node_delta": -4,
+            "height_delta": -1
+          },
+          {
+            "other": 927979,
+            "sum": 930499,
+            "node_delta": -4,
+            "height_delta": -1
+          },
+          {
+            "other": 923977,
+            "sum": 926497,
+            "node_delta": 4,
+            "height_delta": 1
+          },
+          {
+            "other": 919600,
+            "sum": 922120,
+            "node_delta": -4,
+            "height_delta": -1
+          },
+          {
+            "other": 904475,
+            "sum": 906995,
+            "node_delta": -4,
+            "height_delta": -1
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 11,
+            "sum": 2531,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 16,
+            "sum": 2536,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 19,
+            "sum": 2539,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 23,
+            "sum": 2543,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 25,
+            "sum": 2545,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 29,
+            "sum": 2549,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 31,
+            "sum": 2551,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 34,
+            "sum": 2554,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 37,
+            "sum": 2557,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 38,
+            "sum": 2558,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 99991,
+        "pairs": 1000000,
+        "prime_results": 76121,
+        "perfect_power_results": 796,
+        "height_delta": {
+          "-3": 7,
+          "-2": 34322,
+          "-1": 259996,
+          "0": 411340,
+          "1": 260017,
+          "2": 34312,
+          "3": 6
+        },
+        "node_delta": {
+          "-8": 19,
+          "-7": 535,
+          "-6": 4098,
+          "-5": 16758,
+          "-4": 43421,
+          "-3": 82130,
+          "-2": 121345,
+          "-1": 148211,
+          "0": 158630,
+          "1": 149164,
+          "2": 123473,
+          "3": 83785,
+          "4": 45350,
+          "5": 17919,
+          "6": 4505,
+          "7": 627,
+          "8": 30
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 43504,
+            "example": [
+              70,
+              100061
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 36937,
+            "example": [
+              15,
+              100006
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 36581,
+            "example": [
+              30,
+              100021
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 3,
+            "count": 32563,
+            "example": [
+              60,
+              100051
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 9,
+            "count": 32557,
+            "example": [
+              21,
+              100012
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 6,
+            "count": 30317,
+            "example": [
+              120,
+              100111
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 9,
+            "count": 29680,
+            "example": [
+              170,
+              100161
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 16,
+            "count": 26573,
+            "example": [
+              65,
+              100056
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 3,
+            "count": 25894,
+            "example": [
+              660,
+              100651
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 14,
+            "count": 25519,
+            "example": [
+              14,
+              100005
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 3,
+            "count": 24470,
+            "example": [
+              210,
+              100201
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 22437,
+            "example": [
+              10,
+              100001
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 21561,
+            "example": [
+              174,
+              100165
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 21145,
+            "example": [
+              462,
+              100453
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 16,
+            "count": 19066,
+            "example": [
+              285,
+              100276
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 993689,
+            "sum": 1093680,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 980100,
+            "sum": 1080091,
+            "node_delta": -8,
+            "height_delta": -2
+          },
+          {
+            "other": 967229,
+            "sum": 1067220,
+            "node_delta": 8,
+            "height_delta": 1
+          },
+          {
+            "other": 963900,
+            "sum": 1063891,
+            "node_delta": -8,
+            "height_delta": -2
+          },
+          {
+            "other": 943289,
+            "sum": 1043280,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 933209,
+            "sum": 1033200,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 932400,
+            "sum": 1032391,
+            "node_delta": -8,
+            "height_delta": -2
+          },
+          {
+            "other": 931949,
+            "sum": 1031940,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 923129,
+            "sum": 1023120,
+            "node_delta": 8,
+            "height_delta": 2
+          },
+          {
+            "other": 910800,
+            "sum": 1010791,
+            "node_delta": -8,
+            "height_delta": -2
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 10,
+            "sum": 100001,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 22,
+            "sum": 100013,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 24,
+            "sum": 100015,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 38,
+            "sum": 100029,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 51,
+            "sum": 100042,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 55,
+            "sum": 100046,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 63,
+            "sum": 100054,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 70,
+            "sum": 100061,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 76,
+            "sum": 100067,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 86,
+            "sum": 100077,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 500000,
+        "pairs": 1000000,
+        "prime_results": 72617,
+        "perfect_power_results": 555,
+        "height_delta": {
+          "-2": 6023,
+          "-1": 102413,
+          "0": 783144,
+          "1": 102385,
+          "2": 6035
+        },
+        "node_delta": {
+          "-6": 3,
+          "-5": 538,
+          "-4": 7394,
+          "-3": 40016,
+          "-2": 112766,
+          "-1": 200590,
+          "0": 244501,
+          "1": 209590,
+          "2": 125396,
+          "3": 47915,
+          "4": 10373,
+          "5": 905,
+          "6": 13
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 60680,
+            "example": [
+              42,
+              500042
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 59959,
+            "example": [
+              14,
+              500014
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 56634,
+            "example": [
+              6,
+              500006
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 53147,
+            "example": [
+              102,
+              500102
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 32638,
+            "example": [
+              30,
+              500030
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 30461,
+            "example": [
+              210,
+              500210
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 9,
+            "count": 29539,
+            "example": [
+              120,
+              500120
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 14,
+            "count": 24904,
+            "example": [
+              82,
+              500082
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 24775,
+            "example": [
+              3,
+              500003
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 23823,
+            "example": [
+              57,
+              500057
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 3,
+            "count": 21015,
+            "example": [
+              1482,
+              501482
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 6,
+            "count": 20270,
+            "example": [
+              5,
+              500005
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 16,
+            "count": 20239,
+            "example": [
+              60,
+              500060
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 14,
+            "count": 18853,
+            "example": [
+              390,
+              500390
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 9,
+            "count": 18288,
+            "example": [
+              660,
+              500660
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 878377,
+            "sum": 1378377,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 853429,
+            "sum": 1353429,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 788287,
+            "sum": 1288287,
+            "node_delta": 6,
+            "height_delta": 1
+          },
+          {
+            "other": 781987,
+            "sum": 1281987,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 766111,
+            "sum": 1266111,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 693693,
+            "sum": 1193693,
+            "node_delta": -6,
+            "height_delta": -1
+          },
+          {
+            "other": 686731,
+            "sum": 1186731,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 567567,
+            "sum": 1067567,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 504157,
+            "sum": 1004157,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 480343,
+            "sum": 980343,
+            "node_delta": 6,
+            "height_delta": 2
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 12,
+            "sum": 500012,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 14,
+            "sum": 500014,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 15,
+            "sum": 500015,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 26,
+            "sum": 500026,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 29,
+            "sum": 500029,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 33,
+            "sum": 500033,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 36,
+            "sum": 500036,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 39,
+            "sum": 500039,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 41,
+            "sum": 500041,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 42,
+            "sum": 500042,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      },
+      {
+        "anchor": 1000000,
+        "pairs": 1000000,
+        "prime_results": 70435,
+        "perfect_power_results": 441,
+        "height_delta": {
+          "-2": 6030,
+          "-1": 102449,
+          "0": 783060,
+          "1": 102440,
+          "2": 6021
+        },
+        "node_delta": {
+          "-6": 5,
+          "-5": 522,
+          "-4": 7191,
+          "-3": 38434,
+          "-2": 110955,
+          "-1": 197955,
+          "0": 243481,
+          "1": 211202,
+          "2": 127505,
+          "3": 50292,
+          "4": 11323,
+          "5": 1112,
+          "6": 23
+        },
+        "common_tree_shape_transitions": [
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 6,
+            "count": 60315,
+            "example": [
+              30,
+              1000030
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 3,
+            "count": 58900,
+            "example": [
+              15,
+              1000015
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 6,
+            "count": 56969,
+            "example": [
+              6,
+              1000006
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 3,
+            "count": 52364,
+            "example": [
+              114,
+              1000114
+            ]
+          },
+          {
+            "source_shape_id": 6,
+            "target_shape_id": 14,
+            "count": 33723,
+            "example": [
+              42,
+              1000042
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 6,
+            "count": 30097,
+            "example": [
+              546,
+              1000546
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 9,
+            "count": 30020,
+            "example": [
+              84,
+              1000084
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 14,
+            "count": 25773,
+            "example": [
+              10,
+              1000010
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 3,
+            "count": 24226,
+            "example": [
+              7,
+              1000007
+            ]
+          },
+          {
+            "source_shape_id": 3,
+            "target_shape_id": 1,
+            "count": 23028,
+            "example": [
+              33,
+              1000033
+            ]
+          },
+          {
+            "source_shape_id": 9,
+            "target_shape_id": 16,
+            "count": 21292,
+            "example": [
+              60,
+              1000060
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 3,
+            "count": 20764,
+            "example": [
+              462,
+              1000462
+            ]
+          },
+          {
+            "source_shape_id": 1,
+            "target_shape_id": 6,
+            "count": 20484,
+            "example": [
+              2,
+              1000002
+            ]
+          },
+          {
+            "source_shape_id": 14,
+            "target_shape_id": 14,
+            "count": 19173,
+            "example": [
+              210,
+              1000210
+            ]
+          },
+          {
+            "source_shape_id": 16,
+            "target_shape_id": 9,
+            "count": 18661,
+            "example": [
+              420,
+              1000420
+            ]
+          }
+        ],
+        "largest_absolute_node_changes": [
+          {
+            "other": 990989,
+            "sum": 1990989,
+            "node_delta": 6,
+            "height_delta": 1
+          },
+          {
+            "other": 980343,
+            "sum": 1980343,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 960686,
+            "sum": 1960686,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 960498,
+            "sum": 1960498,
+            "node_delta": -6,
+            "height_delta": -2
+          },
+          {
+            "other": 909089,
+            "sum": 1909089,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 882881,
+            "sum": 1882881,
+            "node_delta": 6,
+            "height_delta": 1
+          },
+          {
+            "other": 820637,
+            "sum": 1820637,
+            "node_delta": 6,
+            "height_delta": 2
+          },
+          {
+            "other": 819819,
+            "sum": 1819819,
+            "node_delta": -6,
+            "height_delta": -1
+          },
+          {
+            "other": 814274,
+            "sum": 1814274,
+            "node_delta": 6,
+            "height_delta": 1
+          },
+          {
+            "other": 783782,
+            "sum": 1783782,
+            "node_delta": 6,
+            "height_delta": 2
+          }
+        ],
+        "smallest_absolute_node_changes": [
+          {
+            "other": 3,
+            "sum": 1000003,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 9,
+            "sum": 1000009,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 15,
+            "sum": 1000015,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 21,
+            "sum": 1000021,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 24,
+            "sum": 1000024,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 28,
+            "sum": 1000028,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 30,
+            "sum": 1000030,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 37,
+            "sum": 1000037,
+            "node_delta": 0,
+            "height_delta": 0
+          },
+          {
+            "other": 49,
+            "sum": 1000049,
+            "node_delta": 0,
+            "height_delta": -1
+          },
+          {
+            "other": 52,
+            "sum": 1000052,
+            "node_delta": 0,
+            "height_delta": 0
+          }
+        ]
+      }
+    ]
+  }
+}
