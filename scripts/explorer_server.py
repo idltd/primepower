@@ -30,6 +30,7 @@ class ExplorerData:
         return {
             "n": n,
             "factorization": [{"prime": p, "exponent": e} for p, e in zip(factors.primes, factors.exponents)],
+            "columns": self._columns(n),
             "flat": self._flat(n),
             "recursive": self._recursive(n),
             "tree": self._tree(n),
@@ -65,7 +66,18 @@ class ExplorerData:
         factors = self.analysis.factor(n)
         by_prime = dict(zip(factors.primes, factors.exponents))
         columns = int(self.analysis.prime_columns[n])
-        return "0" + "".join(str(by_prime.get(p, 0)) for p in self.analysis.primes[:columns])
+        return "0" + "".join(
+            str(exponent) if exponent < 10 else f"[{exponent}]"
+            for exponent in (by_prime.get(p, 0) for p in self.analysis.primes[:columns])
+        )
+
+    def _columns(self, n: int):
+        if n == 1:
+            return []
+        factors = self.analysis.factor(n)
+        by_prime = dict(zip(factors.primes, factors.exponents))
+        columns = int(self.analysis.prime_columns[n])
+        return [{"prime": prime, "exponent": by_prime.get(prime, 0)} for prime in self.analysis.primes[:columns]]
 
     def _recursive(self, n: int) -> str:
         if n == 1:

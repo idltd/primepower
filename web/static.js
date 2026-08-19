@@ -60,7 +60,10 @@ window.StaticPrimepower = (() => {
     if (n === 1) return '1';
     const factors = factor(n), byPrime = new Map(factors.map(item => [item.prime, item.exponent]));
     const columns = primeIndex.get(factors.at(-1).prime) + 1;
-    return '0' + primes.slice(0, columns).map(prime => byPrime.get(prime) || 0).join('');
+    return '0' + primes.slice(0, columns).map(prime => {
+      const exponent = byPrime.get(prime) || 0;
+      return exponent < 10 ? exponent : `[${exponent}]`;
+    }).join('');
   }
 
   function tree(n) {
@@ -88,7 +91,9 @@ window.StaticPrimepower = (() => {
     const factors = factor(n), distinct = subtreeValues(n).size;
     const columns = n === 1 ? 0 : primeIndex.get(factors.at(-1).prime) + 1;
     return {
-      n, factorization: factors, flat: flat(n), recursive: recursive(n), tree: tree(n), shape_id: shape(n),
+      n, factorization: factors,
+      columns: n === 1 ? [] : primes.slice(0, primeIndex.get(factors.at(-1).prime) + 1).map(prime => ({prime, exponent: factors.find(item => item.prime === prime)?.exponent || 0})),
+      flat: flat(n), recursive: recursive(n), tree: tree(n), shape_id: shape(n),
       metrics: {
         prime_columns: columns, prime_support: support(n), height: height(n), nodes: nodes(n), leaves: leaves(n),
         distinct_subtrees: distinct, repeated_subtrees: nodes(n) - distinct, dag_nodes: distinct,

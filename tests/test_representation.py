@@ -49,3 +49,8 @@ def test_graph_renderer_keeps_prime_column_labels():
 
 def test_recursive_renderer_is_structurally_literal():
     assert render(encode(16)) == "01(01(01))"
+
+
+def test_multidigit_flat_exponents_are_single_tokens():
+    assert render_flat(encode(2**10)) == "0[10]"
+    assert render_flat(encode((2**10) * 3)) == "0[10]1"

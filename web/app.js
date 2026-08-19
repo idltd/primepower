@@ -35,6 +35,7 @@ async function inspect(number, updateHash = true) {
     $('#number-input').value = number;
     $('#number-summary').innerHTML = metricCards(data);
     $('#flat').textContent = data.flat;
+    $('#columns').innerHTML = data.columns.map(column => `<span class="column-token ${column.exponent ? 'nonzero' : ''}"><b>${column.exponent}</b><small>p=${column.prime}</small></span>`).join('') || '<span class="muted">No prime columns</span>';
     $('#recursive').textContent = data.recursive;
     $('#tree').innerHTML = treeHTML(data.tree);
     drawCarries(data);

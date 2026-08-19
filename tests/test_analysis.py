@@ -22,11 +22,12 @@ def test_factorization_and_class_keys():
 
 
 def test_recursive_text_lengths_match_renderer():
-    from primepower import encode, render
+    from primepower import encode, render, render_flat
 
     a = RangeAnalysis(100)
     for n in range(1, 101):
         assert a.recursive_text_length[n] == len(render(encode(n)))
+        assert a.flat_text_length[n] == len(render_flat(encode(n)))
 
 
 def test_prime_and_perfect_power_detection():

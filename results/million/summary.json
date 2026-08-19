@@ -14,10 +14,10 @@
   },
   "runtime": {
     "python": "3.12.6",
-    "build_seconds": 43.598924099991564,
+    "build_seconds": 26.58081139996648,
     "memory_note": "allocation tracing disabled because it dominated runtime; core metrics use compact typed arrays",
-    "total_seconds": 379.5225281000021,
-    "dataset_bytes": 9812267
+    "total_seconds": 244.54910999996355,
+    "dataset_bytes": 9812330
   },
   "distributions": {
     "prime_support": {

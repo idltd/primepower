@@ -25,3 +25,9 @@ select {
 .transport { margin-top: 2px; }
 .inline-title { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
 .selected-column { color: var(--lime); }
+
+.columns { display: flex; gap: 5px; overflow-x: auto; padding-bottom: 4px; }
+.column-token { min-width: 42px; border: 1px solid #34505a; border-radius: 7px; text-align: center; background: #091319; }
+.column-token b { display: block; padding: 3px 7px; font: 700 14px ui-monospace, monospace; }
+.column-token small { display: block; padding: 2px 5px; color: var(--muted); border-top: 1px solid #253840; font: 10px ui-monospace, monospace; }
+.column-token.nonzero { border-color: var(--cyan); }

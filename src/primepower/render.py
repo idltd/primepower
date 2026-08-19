@@ -6,13 +6,21 @@ from .model import Factorization, One, Structure, decode
 
 
 def render_flat(structure: Structure) -> str:
-    """Render exponent values in ascending-prime order after the initial 0."""
+    """Render exponent values in ascending-prime order after the initial 0.
+
+    Single-digit columns retain the compact original notation. Multi-digit
+    exponents are bracketed so ``[10]`` is one column token, not two columns.
+    """
     if isinstance(structure, One):
         return "1"
     return "0" + "".join(
-        "0" if exponent is None else str(decode(exponent))
+        "0" if exponent is None else _flat_token(decode(exponent))
         for exponent in structure.exponents
     )
+
+
+def _flat_token(exponent: int) -> str:
+    return str(exponent) if exponent < 10 else f"[{exponent}]"
 
 
 def render(structure: Structure) -> str:

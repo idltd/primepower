@@ -18,9 +18,9 @@ was based on the discarded interpretation.
 Status: exact computation. Reproduce with `scripts/analyze_million.py`.
 
 The run measured structures through 2,000,000 (so sums could be inspected) and
-wrote one million base rows to `results/million/metrics.csv.gz`. The final run
-took 379.5 seconds in Python 3.12.6; building all scalar structural arrays took
-43.6 seconds. The compressed dataset is 9,812,267 bytes. A directly observed
+wrote one million base rows to `results/million/metrics.csv.gz`. The latest run
+took 244.5 seconds in Python 3.12.6; building all scalar structural arrays took
+26.6 seconds. The compressed dataset is 9,812,330 bytes. A directly observed
 working set in the earlier equivalent run was about 102 MiB. Python CPU time,
 not array storage, is the present scaling limit.
 

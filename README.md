@@ -3,7 +3,7 @@
 **A visual computational-mathematics workbench for recursive prime-exponent notation.**
 
 [![Explore the first million integers](https://img.shields.io/badge/explore-1%20to%201%2C000%2C000-b7ed67?style=for-the-badge)](https://idltd.github.io/primepower/)
-[![Tests](https://img.shields.io/badge/tests-35%20passing-57d8d0)](#development)
+[![Tests](https://img.shields.io/badge/tests-36%20passing-57d8d0)](#development)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-ffc65c)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-b69cff)](LICENSE)
 
@@ -31,6 +31,11 @@ own representation follows in parentheses.
 
 The mathematical tree is kept separate from this rendering, so alternative
 notations can be tested without changing the representation itself.
+
+Flat exponents from 0 through 9 retain the original one-character notation.
+An exponent of 10 or more is one bracketed column token: `2^10 = 0[10]`, not
+the ambiguous `010`. The explorer also displays columns as separate labelled
+cells, so textual character width is never mistaken for prime-column position.
 
 ## The surprising counting interpretation
 
@@ -182,7 +187,7 @@ web/
 py -m pytest -q
 ```
 
-The current suite has 35 tests covering round trips through 100, notation,
+The current suite has 36 tests covering round trips through 100, notation,
 structural metrics, carry identities, expression histories, exact fractions and
 division-by-zero preservation.
 

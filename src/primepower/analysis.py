@@ -131,7 +131,9 @@ class RangeAnalysis:
             self.recursive_text_length[n] = (
                 1 + columns + sum(2 + self.recursive_text_length[e] for e in exponents if e > 1)
             )
-            self.flat_text_length[n] = 1 + columns + sum(len(str(e)) - 1 for e in exponents)
+            self.flat_text_length[n] = 1 + columns + sum(
+                len(str(e)) + 1 for e in exponents if e >= 10
+            )
 
             mask = 0
             for exponent in exponents:
